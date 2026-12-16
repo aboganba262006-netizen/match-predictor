@@ -57,7 +57,7 @@ for m in matches:
     })
 predictions = predictions[:10]
 
-with open("data/predictions.json", "w") as f:
+with open("site/predictions.json", "w") as f:
     json.dump(predictions, f, indent=2)
 
 print("Top 5 teams by rating:")
