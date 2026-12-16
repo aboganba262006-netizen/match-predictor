@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2026-12-19T12:30:00Z",
+    "home": "Brentford FC",
+    "away": "Newcastle United FC",
+    "home_win": 52,
+    "draw": 22,
+    "away_win": 26
+  },
+  {
+    "date": "2026-12-19T15:00:00Z",
+    "home": "Leeds United FC",
+    "away": "Fulham FC",
+    "home_win": 57,
+    "draw": 20,
+    "away_win": 23
+  },
+  {
+    "date": "2026-12-19T15:00:00Z",
+    "home": "Manchester City FC",
+    "away": "Hull City AFC",
+    "home_win": 49,
+    "draw": 24,
+    "away_win": 28
+  },
+  {
+    "date": "2026-12-19T15:00:00Z",
+    "home": "AFC Bournemouth",
+    "away": "Coventry City FC",
+    "home_win": 57,
+    "draw": 20,
+    "away_win": 23
+  },
+  {
+    "date": "2026-12-19T17:30:00Z",
+    "home": "Liverpool FC",
+    "away": "Tottenham Hotspur FC",
+    "home_win": 52,
+    "draw": 22,
+    "away_win": 26
+  },
+  {
+    "date": "2026-12-20T14:00:00Z",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Ipswich Town FC",
+    "home_win": 62,
+    "draw": 18,
+    "away_win": 20
+  },
+  {
+    "date": "2026-12-20T14:00:00Z",
+    "home": "Nottingham Forest FC",
+    "away": "Everton FC",
+    "home_win": 45,
+    "draw": 25,
+    "away_win": 30
+  },
+  {
+    "date": "2026-12-20T14:00:00Z",
+    "home": "Sunderland AFC",
+    "away": "Crystal Palace FC",
+    "home_win": 51,
+    "draw": 23,
+    "away_win": 26
+  },
+  {
+    "date": "2026-12-20T16:30:00Z",
+    "home": "Arsenal FC",
+    "away": "Manchester United FC",
+    "home_win": 68,
+    "draw": 15,
+    "away_win": 17
+  },
+  {
+    "date": "2026-12-21T20:00:00Z",
+    "home": "Chelsea FC",
+    "away": "Aston Villa FC",
+    "home_win": 45,
+    "draw": 25,
+    "away_win": 30
+  }
+]
