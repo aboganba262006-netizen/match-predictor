@@ -22,9 +22,9 @@ jobs:
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
       - name: Build predictions
+        run: python ml/elo.py
       - name: Backtest
         run: python ml/backtest.py
-        run: python ml/elo.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
