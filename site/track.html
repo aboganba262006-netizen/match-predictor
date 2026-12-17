@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track record · Match Predictor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html">Predictions</a>
+    <a href="track.html" class="active">Track record</a>
+  </nav>
+  <h1>Track record</h1>
+  <p class="sub">How the model has actually performed</p>
+
+  <h2>Backtest</h2>
+  <div id="backtest">Loading…</div>
+
+  <h2>Live predictions</h2>
+  <div id="live">Loading…</div>
+
+  <h2>Recent backtest results</h2>
+  <div class="card table-wrap" id="recent">Loading…</div>
+
+  <footer>
+    A backtest replays past matches using only information available before each
+    one. Small samples are noisy, so treat these numbers as rough estimates.
+    Predictions are for fun and learning, not betting advice.<br>
+    Football data provided by the Football-Data.org API.
+  </footer>
+</main>
+<script>
+  const LABEL = { H: "Home win", D: "Draw", A: "Away win" };
+
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function stat(value, label) {
+    const card = el("div", "card stat");
+    card.append(el("div", "value", value), el("div", "label", label));
+    return card;
+  }
+
+  function loadJson(path) {
+    return fetch(path).then(r => r.ok ? r.json() : null).catch(() => null);
+  }
+
+  Promise.all([loadJson("backtest.json"), loadJson("history.json")]).then(([bt, hist]) => {
+    // Backtest summary
+    const bEl = document.getElementById("backtest");
+    bEl.textContent = "";
+    if (!bt) {
+      bEl.textContent = "Backtest data not available yet.";
+    } else {
+      const s = bt.summary;
+      const grid = el("div", "stats");
+      grid.append(
+        stat(`${s.model_accuracy}%`, "Model accuracy"),
+        stat(`${s.always_home_accuracy}%`, "Always pick home"),
+        stat(String(s.log_loss), `Log loss (guessing 1/3 each: ${s.uniform_log_loss})`)
+      );
+      bEl.append(grid);
+      bEl.append(el("p", "note",
+        `Walk-forward test on ${s.matches_evaluated} matches of the current season. ` +
+        `Ratings were warmed up on ${s.warmup_matches} earlier matches. ` +
+        `Lower log loss is better.`));
+    }
+
+    // Live results
+    const lEl = document.getElementById("live");
+    lEl.textContent = "";
+    const judged = hist ? Object.values(hist).filter(e => e.result) : [];
+    if (!judged.length) {
+      lEl.textContent = "No live predictions have been judged yet. Results appear here as matches are played.";
+    } else {
+      const correct = judged.filter(e => e.pick === e.result).length;
+      const grid = el("div", "stats");
+      grid.append(
+        stat(`${Math.round(correct / judged.length * 100)}%`, "Live accuracy"),
+        stat(`${correct} / ${judged.length}`, "Correct picks")
+      );
+      lEl.append(grid);
+      lEl.append(el("p", "note",
+        "Predictions saved before kickoff and judged after the final whistle."));
+    }
+
+    // Recent backtest table
+    const rEl = document.getElementById("recent");
+    rEl.textContent = "";
+    if (!bt || !bt.matches.length) { rEl.textContent = "No results yet."; return; }
+    const table = el("table");
+    const head = el("tr");
+    for (const h of ["Date", "Match", "Score", "Pick", "Result", ""]) head.append(el("th", "", h));
+    table.append(head);
+    for (const m of bt.matches.slice(-15).reverse()) {
+      const tr = el("tr");
+      const ok = m.pick === m.result;
+      tr.append(
+        el("td", "", new Date(m.date).toLocaleDateString(undefined, { day: "numeric", month: "short" })),
+        el("td", "", `${m.home} vs ${m.away}`),
+        el("td", "", m.score),
+        el("td", "", LABEL[m.pick]),
+        el("td", "", LABEL[m.result]),
+        el("td", ok ? "ok" : "miss", ok ? "✓" : "✗")
+      );
+      table.append(tr);
+    }
+    rEl.append(table);
+  });
+</script>
+</body>
+</html>

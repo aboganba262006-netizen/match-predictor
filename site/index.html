@@ -4,34 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Match Predictor</title>
-<style>
-  :root { --bg:#f6f7f9; --card:#fff; --text:#16181d; --muted:#6b7280;
-          --border:#e5e7eb; --home:#2563eb; --draw:#9ca3af; --away:#f97316; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0f1115; --card:#181b21; --text:#eef0f4; --muted:#9aa1ad; --border:#262a33; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text);
-         font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
-  h1 { margin:0 0 4px; font-size:1.6rem; }
-  .sub { color:var(--muted); margin:0 0 24px; }
-  .card { background:var(--card); border:1px solid var(--border);
-          border-radius:12px; padding:16px; margin-bottom:12px; }
-  .date { color:var(--muted); font-size:.8rem; }
-  .teams { display:flex; justify-content:space-between; gap:12px;
-           font-weight:600; margin:8px 0 12px; }
-  .bar { display:flex; height:10px; border-radius:5px; overflow:hidden; }
-  .bar .h { background:var(--home); }
-  .bar .d { background:var(--draw); }
-  .bar .a { background:var(--away); }
-  .labels { display:flex; justify-content:space-between;
-            font-size:.8rem; color:var(--muted); margin-top:6px; }
-  footer { color:var(--muted); font-size:.75rem; margin-top:32px; line-height:1.5; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
+  <nav>
+    <a href="index.html" class="active">Predictions</a>
+    <a href="track.html">Track record</a>
+  </nav>
   <h1>Match Predictor</h1>
   <p class="sub">Premier League · upcoming matches</p>
   <div id="list">Loading…</div>
