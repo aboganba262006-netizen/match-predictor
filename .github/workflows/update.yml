@@ -22,11 +22,13 @@ jobs:
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
       - name: Build predictions
+      - name: Backtest
+        run: python ml/backtest.py
         run: python ml/elo.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/matches.json site/predictions.json site/history.json
+          git add data/matches.json site/predictions.json site/history.json site/backtest.json
           git diff --staged --quiet || git commit -m "Update predictions"
           git push
