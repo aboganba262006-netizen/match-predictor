@@ -1,359 +1,187 @@
 {
   "summary": {
-    "matches_played": 150,
-    "warmup_skipped": 40,
-    "matches_evaluated": 110,
-    "model_accuracy": 43.6,
-    "always_home_accuracy": 45.5,
-    "log_loss": 1.061,
+    "warmup_matches": 760,
+    "matches_evaluated": 150,
+    "model_accuracy": 45.3,
+    "always_home_accuracy": 42.0,
+    "log_loss": 1.057,
     "uniform_log_loss": 1.099
   },
   "matches": [
     {
-      "date": "2026-09-18T19:00:00Z",
-      "home": "Brentford FC",
-      "away": "Chelsea FC",
-      "score": "3-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.469
-    },
-    {
-      "date": "2026-09-19T11:30:00Z",
-      "home": "Tottenham Hotspur FC",
-      "away": "Aston Villa FC",
-      "score": "2-3",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.276
-    },
-    {
-      "date": "2026-09-19T14:00:00Z",
-      "home": "Everton FC",
-      "away": "Ipswich Town FC",
-      "score": "1-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.486
-    },
-    {
-      "date": "2026-09-19T14:00:00Z",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Arsenal FC",
-      "score": "3-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.417
-    },
-    {
-      "date": "2026-09-19T14:00:00Z",
-      "home": "Newcastle United FC",
-      "away": "Hull City AFC",
-      "score": "2-1",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.436
-    },
-    {
-      "date": "2026-09-19T16:30:00Z",
-      "home": "Nottingham Forest FC",
-      "away": "Coventry City FC",
-      "score": "0-1",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.249
-    },
-    {
-      "date": "2026-09-20T13:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Liverpool FC",
-      "score": "0-1",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.302
-    },
-    {
-      "date": "2026-09-20T13:00:00Z",
-      "home": "Leeds United FC",
-      "away": "Crystal Palace FC",
-      "score": "0-0",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.213
-    },
-    {
-      "date": "2026-09-20T13:00:00Z",
-      "home": "Manchester City FC",
-      "away": "Sunderland AFC",
-      "score": "5-3",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.552
-    },
-    {
-      "date": "2026-09-20T15:30:00Z",
-      "home": "Fulham FC",
-      "away": "Manchester United FC",
-      "score": "1-1",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.261
-    },
-    {
-      "date": "2026-10-10T11:30:00Z",
+      "id": 560542,
+      "date": "2026-08-21T19:00:00Z",
       "home": "Arsenal FC",
-      "away": "Leeds United FC",
-      "score": "2-1",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.494
-    },
-    {
-      "date": "2026-10-10T14:00:00Z",
-      "home": "Sunderland AFC",
-      "away": "Brighton & Hove Albion FC",
-      "score": "0-2",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.319
-    },
-    {
-      "date": "2026-10-10T14:00:00Z",
-      "home": "Chelsea FC",
-      "away": "AFC Bournemouth",
-      "score": "5-1",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.509
-    },
-    {
-      "date": "2026-10-10T14:00:00Z",
-      "home": "Ipswich Town FC",
-      "away": "Fulham FC",
-      "score": "2-1",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.509
-    },
-    {
-      "date": "2026-10-10T14:00:00Z",
-      "home": "Aston Villa FC",
-      "away": "Brentford FC",
-      "score": "2-2",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.273
-    },
-    {
-      "date": "2026-10-10T16:30:00Z",
-      "home": "Manchester United FC",
-      "away": "Tottenham Hotspur FC",
-      "score": "1-1",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.225
-    },
-    {
-      "date": "2026-10-11T13:00:00Z",
-      "home": "Hull City AFC",
-      "away": "Everton FC",
-      "score": "2-2",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.25
-    },
-    {
-      "date": "2026-10-11T13:00:00Z",
-      "home": "Crystal Palace FC",
-      "away": "Nottingham Forest FC",
-      "score": "3-1",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.463
-    },
-    {
-      "date": "2026-10-11T15:30:00Z",
-      "home": "Liverpool FC",
-      "away": "Manchester City FC",
-      "score": "0-3",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.31
-    },
-    {
-      "date": "2026-10-12T19:00:00Z",
-      "home": "Coventry City FC",
-      "away": "Newcastle United FC",
-      "score": "4-1",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.41
-    },
-    {
-      "date": "2026-10-17T11:30:00Z",
-      "home": "Everton FC",
-      "away": "Chelsea FC",
-      "score": "0-2",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.277
-    },
-    {
-      "date": "2026-10-17T14:00:00Z",
-      "home": "Fulham FC",
-      "away": "Hull City AFC",
-      "score": "1-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.386
-    },
-    {
-      "date": "2026-10-17T14:00:00Z",
-      "home": "Manchester City FC",
-      "away": "Ipswich Town FC",
-      "score": "3-2",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.569
-    },
-    {
-      "date": "2026-10-17T14:00:00Z",
-      "home": "Brentford FC",
-      "away": "Liverpool FC",
-      "score": "1-2",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.276
-    },
-    {
-      "date": "2026-10-17T16:30:00Z",
-      "home": "Newcastle United FC",
-      "away": "Aston Villa FC",
-      "score": "0-1",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.27
-    },
-    {
-      "date": "2026-10-18T13:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Sunderland AFC",
-      "score": "2-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.469
-    },
-    {
-      "date": "2026-10-18T13:00:00Z",
-      "home": "Leeds United FC",
-      "away": "Manchester United FC",
-      "score": "1-1",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.229
-    },
-    {
-      "date": "2026-10-18T13:00:00Z",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Crystal Palace FC",
-      "score": "5-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.537
-    },
-    {
-      "date": "2026-10-18T15:30:00Z",
-      "home": "Nottingham Forest FC",
-      "away": "Arsenal FC",
-      "score": "0-1",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.344
-    },
-    {
-      "date": "2026-10-19T19:00:00Z",
-      "home": "Tottenham Hotspur FC",
       "away": "Coventry City FC",
-      "score": "3-1",
+      "score": "3-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.447
+      "p_actual": 0.743
     },
     {
-      "date": "2026-10-23T19:00:00Z",
+      "id": 560543,
+      "date": "2026-08-22T11:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Manchester United FC",
+      "score": "2-0",
+      "pick": "A",
+      "result": "H",
+      "p_actual": 0.324
+    },
+    {
+      "id": 560544,
+      "date": "2026-08-22T14:00:00Z",
       "home": "Ipswich Town FC",
-      "away": "Nottingham Forest FC",
-      "score": "1-1",
-      "pick": "H",
-      "result": "D",
-      "p_actual": 0.225
-    },
-    {
-      "date": "2026-10-24T11:30:00Z",
-      "home": "Aston Villa FC",
-      "away": "Manchester City FC",
+      "away": "Sunderland AFC",
       "score": "2-1",
       "pick": "A",
       "result": "H",
-      "p_actual": 0.348
+      "p_actual": 0.26
     },
     {
-      "date": "2026-10-24T14:00:00Z",
-      "home": "Arsenal FC",
-      "away": "Everton FC",
-      "score": "2-0",
-      "pick": "H",
-      "result": "H",
-      "p_actual": 0.544
-    },
-    {
-      "date": "2026-10-24T14:00:00Z",
-      "home": "Coventry City FC",
-      "away": "Fulham FC",
+      "id": 560545,
+      "date": "2026-08-22T14:00:00Z",
+      "home": "Nottingham Forest FC",
+      "away": "Leeds United FC",
       "score": "0-1",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.282
+      "p_actual": 0.291
     },
     {
-      "date": "2026-10-24T16:30:00Z",
-      "home": "Chelsea FC",
-      "away": "Tottenham Hotspur FC",
-      "score": "0-2",
-      "pick": "H",
-      "result": "A",
-      "p_actual": 0.246
-    },
-    {
-      "date": "2026-10-25T14:00:00Z",
-      "home": "Liverpool FC",
-      "away": "Brighton & Hove Albion FC",
+      "id": 560546,
+      "date": "2026-08-22T14:00:00Z",
+      "home": "Everton FC",
+      "away": "Crystal Palace FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.441
+      "p_actual": 0.485
     },
     {
-      "date": "2026-10-25T14:00:00Z",
+      "id": 560547,
+      "date": "2026-08-22T16:30:00Z",
+      "home": "Brentford FC",
+      "away": "Tottenham Hotspur FC",
+      "score": "3-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.63
+    },
+    {
+      "id": 560548,
+      "date": "2026-08-23T13:00:00Z",
+      "home": "Manchester City FC",
+      "away": "AFC Bournemouth",
+      "score": "2-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.606
+    },
+    {
+      "id": 560549,
+      "date": "2026-08-23T13:00:00Z",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Aston Villa FC",
+      "score": "4-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.389
+    },
+    {
+      "id": 560550,
+      "date": "2026-08-23T15:30:00Z",
+      "home": "Newcastle United FC",
+      "away": "Liverpool FC",
+      "score": "2-2",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.299
+    },
+    {
+      "id": 560551,
+      "date": "2026-08-24T19:00:00Z",
+      "home": "Fulham FC",
+      "away": "Chelsea FC",
+      "score": "2-3",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.298
+    },
+    {
+      "id": 560555,
+      "date": "2026-08-28T19:00:00Z",
       "home": "Crystal Palace FC",
+      "away": "Manchester City FC",
+      "score": "1-4",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.551
+    },
+    {
+      "id": 560552,
+      "date": "2026-08-29T11:30:00Z",
+      "home": "Liverpool FC",
+      "away": "Nottingham Forest FC",
+      "score": "2-2",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.183
+    },
+    {
+      "id": 560560,
+      "date": "2026-08-29T14:00:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Everton FC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.197
+    },
+    {
+      "id": 560561,
+      "date": "2026-08-29T14:00:00Z",
+      "home": "Coventry City FC",
+      "away": "Hull City AFC",
+      "score": "0-1",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.3
+    },
+    {
+      "id": 560558,
+      "date": "2026-08-29T16:30:00Z",
+      "home": "Tottenham Hotspur FC",
       "away": "Newcastle United FC",
       "score": "0-2",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.288
+      "p_actual": 0.381
     },
     {
-      "date": "2026-10-25T14:00:00Z",
-      "home": "Manchester United FC",
-      "away": "AFC Bournemouth",
-      "score": "0-3",
+      "id": 560554,
+      "date": "2026-08-30T13:00:00Z",
+      "home": "Sunderland AFC",
+      "away": "Fulham FC",
+      "score": "1-0",
       "pick": "H",
-      "result": "A",
-      "p_actual": 0.274
+      "result": "H",
+      "p_actual": 0.493
     },
     {
-      "date": "2026-10-25T14:00:00Z",
-      "home": "Hull City AFC",
+      "id": 560556,
+      "date": "2026-08-30T13:00:00Z",
+      "home": "Chelsea FC",
+      "away": "Brighton & Hove Albion FC",
+      "score": "4-3",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.452
+    },
+    {
+      "id": 560559,
+      "date": "2026-08-30T13:00:00Z",
+      "home": "Leeds United FC",
       "away": "Brentford FC",
       "score": "1-1",
       "pick": "H",
@@ -361,643 +189,1324 @@
       "p_actual": 0.251
     },
     {
+      "id": 560553,
+      "date": "2026-08-30T15:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Ipswich Town FC",
+      "score": "5-2",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.77
+    },
+    {
+      "id": 560557,
+      "date": "2026-08-31T19:00:00Z",
+      "home": "Aston Villa FC",
+      "away": "Arsenal FC",
+      "score": "0-1",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.442
+    },
+    {
+      "id": 560566,
+      "date": "2026-09-04T19:00:00Z",
+      "home": "Ipswich Town FC",
+      "away": "Liverpool FC",
+      "score": "0-2",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.585
+    },
+    {
+      "id": 560571,
+      "date": "2026-09-05T11:30:00Z",
+      "home": "Newcastle United FC",
+      "away": "AFC Bournemouth",
+      "score": "2-2",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.281
+    },
+    {
+      "id": 560562,
+      "date": "2026-09-05T14:00:00Z",
+      "home": "Nottingham Forest FC",
+      "away": "Tottenham Hotspur FC",
+      "score": "0-0",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.179
+    },
+    {
+      "id": 560563,
+      "date": "2026-09-05T14:00:00Z",
+      "home": "Manchester City FC",
+      "away": "Coventry City FC",
+      "score": "1-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.744
+    },
+    {
+      "id": 560564,
+      "date": "2026-09-05T14:00:00Z",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Leeds United FC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.237
+    },
+    {
+      "id": 560565,
+      "date": "2026-09-05T14:00:00Z",
+      "home": "Brentford FC",
+      "away": "Sunderland AFC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.229
+    },
+    {
+      "id": 560568,
+      "date": "2026-09-05T14:00:00Z",
+      "home": "Fulham FC",
+      "away": "Crystal Palace FC",
+      "score": "2-3",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.271
+    },
+    {
+      "id": 560569,
+      "date": "2026-09-05T16:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Aston Villa FC",
+      "score": "0-0",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.276
+    },
+    {
+      "id": 560567,
+      "date": "2026-09-06T13:00:00Z",
+      "home": "Everton FC",
+      "away": "Manchester United FC",
+      "score": "2-2",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.291
+    },
+    {
+      "id": 560570,
+      "date": "2026-09-06T15:30:00Z",
+      "home": "Arsenal FC",
+      "away": "Chelsea FC",
+      "score": "2-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.708
+    },
+    {
+      "id": 560572,
+      "date": "2026-09-12T14:00:00Z",
+      "home": "Crystal Palace FC",
+      "away": "Ipswich Town FC",
+      "score": "2-3",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.181
+    },
+    {
+      "id": 560573,
+      "date": "2026-09-12T14:00:00Z",
+      "home": "Liverpool FC",
+      "away": "Fulham FC",
+      "score": "0-0",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.167
+    },
+    {
+      "id": 560574,
+      "date": "2026-09-12T14:00:00Z",
+      "home": "Aston Villa FC",
+      "away": "Nottingham Forest FC",
+      "score": "1-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.227
+    },
+    {
+      "id": 560576,
+      "date": "2026-09-12T14:00:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Brentford FC",
+      "score": "2-2",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.221
+    },
+    {
+      "id": 560581,
+      "date": "2026-09-12T14:00:00Z",
+      "home": "Chelsea FC",
+      "away": "Hull City AFC",
+      "score": "2-2",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.232
+    },
+    {
+      "id": 560575,
+      "date": "2026-09-12T16:30:00Z",
+      "home": "Tottenham Hotspur FC",
+      "away": "Everton FC",
+      "score": "0-0",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.281
+    },
+    {
+      "id": 560577,
+      "date": "2026-09-12T19:00:00Z",
+      "home": "Sunderland AFC",
+      "away": "Arsenal FC",
+      "score": "0-2",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.55
+    },
+    {
+      "id": 560578,
+      "date": "2026-09-13T13:00:00Z",
+      "home": "Coventry City FC",
+      "away": "Brighton & Hove Albion FC",
+      "score": "0-5",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.336
+    },
+    {
+      "id": 560580,
+      "date": "2026-09-13T15:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Manchester City FC",
+      "score": "0-1",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.385
+    },
+    {
+      "id": 560579,
+      "date": "2026-09-14T19:00:00Z",
+      "home": "Leeds United FC",
+      "away": "Newcastle United FC",
+      "score": "4-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.486
+    },
+    {
+      "id": 560591,
+      "date": "2026-09-18T19:00:00Z",
+      "home": "Brentford FC",
+      "away": "Chelsea FC",
+      "score": "3-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.474
+    },
+    {
+      "id": 560587,
+      "date": "2026-09-19T11:30:00Z",
+      "home": "Tottenham Hotspur FC",
+      "away": "Aston Villa FC",
+      "score": "2-3",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.459
+    },
+    {
+      "id": 560584,
+      "date": "2026-09-19T14:00:00Z",
+      "home": "Everton FC",
+      "away": "Ipswich Town FC",
+      "score": "1-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.674
+    },
+    {
+      "id": 560586,
+      "date": "2026-09-19T14:00:00Z",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Arsenal FC",
+      "score": "3-0",
+      "pick": "A",
+      "result": "H",
+      "p_actual": 0.256
+    },
+    {
+      "id": 560588,
+      "date": "2026-09-19T14:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Hull City AFC",
+      "score": "2-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.445
+    },
+    {
+      "id": 560589,
+      "date": "2026-09-19T16:30:00Z",
+      "home": "Nottingham Forest FC",
+      "away": "Coventry City FC",
+      "score": "0-1",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.247
+    },
+    {
+      "id": 560582,
+      "date": "2026-09-20T13:00:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Liverpool FC",
+      "score": "0-1",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.299
+    },
+    {
+      "id": 560585,
+      "date": "2026-09-20T13:00:00Z",
+      "home": "Leeds United FC",
+      "away": "Crystal Palace FC",
+      "score": "0-0",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.194
+    },
+    {
+      "id": 560590,
+      "date": "2026-09-20T13:00:00Z",
+      "home": "Manchester City FC",
+      "away": "Sunderland AFC",
+      "score": "5-3",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.726
+    },
+    {
+      "id": 560583,
+      "date": "2026-09-20T15:30:00Z",
+      "home": "Fulham FC",
+      "away": "Manchester United FC",
+      "score": "1-1",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.276
+    },
+    {
+      "id": 560593,
+      "date": "2026-10-10T11:30:00Z",
+      "home": "Arsenal FC",
+      "away": "Leeds United FC",
+      "score": "2-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.719
+    },
+    {
+      "id": 560592,
+      "date": "2026-10-10T14:00:00Z",
+      "home": "Sunderland AFC",
+      "away": "Brighton & Hove Albion FC",
+      "score": "0-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.331
+    },
+    {
+      "id": 560595,
+      "date": "2026-10-10T14:00:00Z",
+      "home": "Chelsea FC",
+      "away": "AFC Bournemouth",
+      "score": "5-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.43
+    },
+    {
+      "id": 560599,
+      "date": "2026-10-10T14:00:00Z",
+      "home": "Ipswich Town FC",
+      "away": "Fulham FC",
+      "score": "2-1",
+      "pick": "A",
+      "result": "H",
+      "p_actual": 0.311
+    },
+    {
+      "id": 560601,
+      "date": "2026-10-10T14:00:00Z",
+      "home": "Aston Villa FC",
+      "away": "Brentford FC",
+      "score": "2-2",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.236
+    },
+    {
+      "id": 560600,
+      "date": "2026-10-10T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Tottenham Hotspur FC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.129
+    },
+    {
+      "id": 560594,
+      "date": "2026-10-11T13:00:00Z",
+      "home": "Hull City AFC",
+      "away": "Everton FC",
+      "score": "2-2",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.243
+    },
+    {
+      "id": 560596,
+      "date": "2026-10-11T13:00:00Z",
+      "home": "Crystal Palace FC",
+      "away": "Nottingham Forest FC",
+      "score": "3-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.429
+    },
+    {
+      "id": 560598,
+      "date": "2026-10-11T15:30:00Z",
+      "home": "Liverpool FC",
+      "away": "Manchester City FC",
+      "score": "0-3",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.409
+    },
+    {
+      "id": 560597,
+      "date": "2026-10-12T19:00:00Z",
+      "home": "Coventry City FC",
+      "away": "Newcastle United FC",
+      "score": "4-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.406
+    },
+    {
+      "id": 560603,
+      "date": "2026-10-17T11:30:00Z",
+      "home": "Everton FC",
+      "away": "Chelsea FC",
+      "score": "0-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.305
+    },
+    {
+      "id": 560602,
+      "date": "2026-10-17T14:00:00Z",
+      "home": "Fulham FC",
+      "away": "Hull City AFC",
+      "score": "1-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.392
+    },
+    {
+      "id": 560610,
+      "date": "2026-10-17T14:00:00Z",
+      "home": "Manchester City FC",
+      "away": "Ipswich Town FC",
+      "score": "3-2",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.859
+    },
+    {
+      "id": 560611,
+      "date": "2026-10-17T14:00:00Z",
+      "home": "Brentford FC",
+      "away": "Liverpool FC",
+      "score": "1-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.314
+    },
+    {
+      "id": 560607,
+      "date": "2026-10-17T16:30:00Z",
+      "home": "Newcastle United FC",
+      "away": "Aston Villa FC",
+      "score": "0-1",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.328
+    },
+    {
+      "id": 560604,
+      "date": "2026-10-18T13:00:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Sunderland AFC",
+      "score": "2-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.542
+    },
+    {
+      "id": 560605,
+      "date": "2026-10-18T13:00:00Z",
+      "home": "Leeds United FC",
+      "away": "Manchester United FC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.279
+    },
+    {
+      "id": 560609,
+      "date": "2026-10-18T13:00:00Z",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Crystal Palace FC",
+      "score": "5-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.609
+    },
+    {
+      "id": 560608,
+      "date": "2026-10-18T15:30:00Z",
+      "home": "Nottingham Forest FC",
+      "away": "Arsenal FC",
+      "score": "0-1",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.599
+    },
+    {
+      "id": 560606,
+      "date": "2026-10-19T19:00:00Z",
+      "home": "Tottenham Hotspur FC",
+      "away": "Coventry City FC",
+      "score": "3-1",
+      "pick": "A",
+      "result": "H",
+      "p_actual": 0.343
+    },
+    {
+      "id": 560620,
+      "date": "2026-10-23T19:00:00Z",
+      "home": "Ipswich Town FC",
+      "away": "Nottingham Forest FC",
+      "score": "1-1",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.274
+    },
+    {
+      "id": 560614,
+      "date": "2026-10-24T11:30:00Z",
+      "home": "Aston Villa FC",
+      "away": "Manchester City FC",
+      "score": "2-1",
+      "pick": "A",
+      "result": "H",
+      "p_actual": 0.286
+    },
+    {
+      "id": 560616,
+      "date": "2026-10-24T14:00:00Z",
+      "home": "Arsenal FC",
+      "away": "Everton FC",
+      "score": "2-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.764
+    },
+    {
+      "id": 560618,
+      "date": "2026-10-24T14:00:00Z",
+      "home": "Coventry City FC",
+      "away": "Fulham FC",
+      "score": "0-1",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.283
+    },
+    {
+      "id": 560617,
+      "date": "2026-10-24T16:30:00Z",
+      "home": "Chelsea FC",
+      "away": "Tottenham Hotspur FC",
+      "score": "0-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.183
+    },
+    {
+      "id": 560612,
+      "date": "2026-10-25T14:00:00Z",
+      "home": "Liverpool FC",
+      "away": "Brighton & Hove Albion FC",
+      "score": "2-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.497
+    },
+    {
+      "id": 560613,
+      "date": "2026-10-25T14:00:00Z",
+      "home": "Crystal Palace FC",
+      "away": "Newcastle United FC",
+      "score": "0-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.306
+    },
+    {
+      "id": 560615,
+      "date": "2026-10-25T14:00:00Z",
+      "home": "Manchester United FC",
+      "away": "AFC Bournemouth",
+      "score": "0-3",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.264
+    },
+    {
+      "id": 560619,
+      "date": "2026-10-25T14:00:00Z",
+      "home": "Hull City AFC",
+      "away": "Brentford FC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.271
+    },
+    {
+      "id": 560621,
       "date": "2026-10-25T16:30:00Z",
       "home": "Sunderland AFC",
       "away": "Leeds United FC",
       "score": "0-0",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.28
+      "p_actual": 0.274
     },
     {
+      "id": 560626,
       "date": "2026-10-31T12:30:00Z",
       "home": "Chelsea FC",
       "away": "Manchester United FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.52
+      "p_actual": 0.425
     },
     {
+      "id": 560623,
       "date": "2026-10-31T15:00:00Z",
       "home": "Manchester City FC",
       "away": "Brighton & Hove Albion FC",
       "score": "0-1",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.262
+      "p_actual": 0.182
     },
     {
+      "id": 560624,
       "date": "2026-10-31T15:00:00Z",
       "home": "AFC Bournemouth",
       "away": "Leeds United FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.444
+      "p_actual": 0.526
     },
     {
+      "id": 560625,
       "date": "2026-10-31T15:00:00Z",
       "home": "Coventry City FC",
       "away": "Sunderland AFC",
       "score": "3-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.469
+      "p_actual": 0.434
     },
     {
+      "id": 560629,
       "date": "2026-10-31T15:00:00Z",
       "home": "Hull City AFC",
       "away": "Ipswich Town FC",
       "score": "2-2",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.239
+      "p_actual": 0.157
     },
     {
+      "id": 560630,
       "date": "2026-10-31T15:00:00Z",
       "home": "Brentford FC",
       "away": "Nottingham Forest FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.535
+      "p_actual": 0.565
     },
     {
+      "id": 560627,
       "date": "2026-10-31T17:30:00Z",
       "home": "Tottenham Hotspur FC",
       "away": "Crystal Palace FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.507
+      "p_actual": 0.431
     },
     {
+      "id": 560628,
       "date": "2026-10-31T20:00:00Z",
       "home": "Aston Villa FC",
       "away": "Fulham FC",
       "score": "1-1",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.227
+      "p_actual": 0.18
     },
     {
+      "id": 560631,
       "date": "2026-11-01T16:30:00Z",
       "home": "Liverpool FC",
       "away": "Arsenal FC",
       "score": "0-1",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.31
+      "p_actual": 0.433
     },
     {
+      "id": 560622,
       "date": "2026-11-02T20:00:00Z",
       "home": "Newcastle United FC",
       "away": "Everton FC",
       "score": "0-1",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.286
+      "p_actual": 0.276
     },
     {
+      "id": 560634,
       "date": "2026-11-06T20:00:00Z",
       "home": "Everton FC",
       "away": "Coventry City FC",
       "score": "3-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.539
+      "p_actual": 0.529
     },
     {
+      "id": 560632,
       "date": "2026-11-07T12:30:00Z",
       "home": "Leeds United FC",
       "away": "Tottenham Hotspur FC",
       "score": "1-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.467
+      "p_actual": 0.584
     },
     {
+      "id": 560640,
       "date": "2026-11-07T15:00:00Z",
       "home": "Arsenal FC",
       "away": "Hull City AFC",
       "score": "1-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.592
+      "p_actual": 0.783
     },
     {
+      "id": 560633,
       "date": "2026-11-07T15:00:00Z",
       "home": "Fulham FC",
       "away": "Newcastle United FC",
       "score": "1-1",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.245
+      "p_actual": 0.246
     },
     {
+      "id": 560641,
       "date": "2026-11-07T17:30:00Z",
       "home": "Nottingham Forest FC",
       "away": "Manchester City FC",
       "score": "3-1",
       "pick": "A",
       "result": "H",
-      "p_actual": 0.339
+      "p_actual": 0.229
     },
     {
+      "id": 560635,
       "date": "2026-11-08T14:00:00Z",
       "home": "Crystal Palace FC",
       "away": "Liverpool FC",
       "score": "1-3",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.338
+      "p_actual": 0.466
     },
     {
+      "id": 560636,
       "date": "2026-11-08T14:00:00Z",
       "home": "Sunderland AFC",
       "away": "Chelsea FC",
       "score": "1-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.36
+      "p_actual": 0.362
     },
     {
+      "id": 560637,
       "date": "2026-11-08T14:00:00Z",
       "home": "Ipswich Town FC",
       "away": "AFC Bournemouth",
       "score": "1-2",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.294
+      "p_actual": 0.546
     },
     {
+      "id": 560638,
       "date": "2026-11-08T14:00:00Z",
       "home": "Brighton & Hove Albion FC",
       "away": "Brentford FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.515
+      "p_actual": 0.533
     },
     {
+      "id": 560639,
       "date": "2026-11-08T16:30:00Z",
       "home": "Manchester United FC",
       "away": "Aston Villa FC",
       "score": "4-4",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.27
+      "p_actual": 0.265
     },
     {
+      "id": 560643,
       "date": "2026-11-21T12:30:00Z",
       "home": "Manchester City FC",
       "away": "Fulham FC",
       "score": "1-1",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.208
+      "p_actual": 0.13
     },
     {
+      "id": 560642,
       "date": "2026-11-21T15:00:00Z",
       "home": "Chelsea FC",
       "away": "Leeds United FC",
       "score": "1-4",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.286
+      "p_actual": 0.281
     },
     {
+      "id": 560644,
       "date": "2026-11-21T15:00:00Z",
       "home": "Aston Villa FC",
       "away": "Sunderland AFC",
       "score": "0-0",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.214
+      "p_actual": 0.181
     },
     {
+      "id": 560647,
       "date": "2026-11-21T15:00:00Z",
       "home": "AFC Bournemouth",
       "away": "Nottingham Forest FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.538
+      "p_actual": 0.614
     },
     {
+      "id": 560648,
       "date": "2026-11-21T15:00:00Z",
       "home": "Tottenham Hotspur FC",
       "away": "Ipswich Town FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.491
+      "p_actual": 0.577
     },
     {
+      "id": 560650,
       "date": "2026-11-21T15:00:00Z",
       "home": "Coventry City FC",
       "away": "Crystal Palace FC",
       "score": "3-2",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.488
+      "p_actual": 0.51
     },
     {
+      "id": 560651,
       "date": "2026-11-21T17:30:00Z",
       "home": "Newcastle United FC",
       "away": "Arsenal FC",
       "score": "2-2",
       "pick": "A",
       "result": "D",
-      "p_actual": 0.284
+      "p_actual": 0.177
     },
     {
+      "id": 560646,
       "date": "2026-11-22T14:00:00Z",
       "home": "Hull City AFC",
       "away": "Brighton & Hove Albion FC",
       "score": "2-0",
-      "pick": "H",
+      "pick": "A",
       "result": "H",
-      "p_actual": 0.361
+      "p_actual": 0.324
     },
     {
+      "id": 560645,
       "date": "2026-11-22T16:30:00Z",
       "home": "Liverpool FC",
       "away": "Manchester United FC",
       "score": "4-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.569
+      "p_actual": 0.554
     },
     {
+      "id": 560649,
       "date": "2026-11-23T20:00:00Z",
       "home": "Brentford FC",
       "away": "Everton FC",
       "score": "4-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.452
+      "p_actual": 0.499
     },
     {
+      "id": 560658,
       "date": "2026-11-27T20:00:00Z",
       "home": "Nottingham Forest FC",
       "away": "Chelsea FC",
       "score": "3-2",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.421
+      "p_actual": 0.404
     },
     {
+      "id": 560652,
       "date": "2026-11-28T15:00:00Z",
       "home": "Leeds United FC",
       "away": "Coventry City FC",
       "score": "3-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.551
+      "p_actual": 0.572
     },
     {
+      "id": 560655,
       "date": "2026-11-28T15:00:00Z",
       "home": "Manchester United FC",
       "away": "Brentford FC",
       "score": "0-4",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.336
+      "p_actual": 0.289
     },
     {
+      "id": 560653,
       "date": "2026-11-28T17:30:00Z",
       "home": "Ipswich Town FC",
       "away": "Aston Villa FC",
       "score": "2-2",
-      "pick": "H",
+      "pick": "A",
       "result": "D",
-      "p_actual": 0.268
+      "p_actual": 0.197
     },
     {
+      "id": 560656,
       "date": "2026-11-29T12:00:00Z",
       "home": "Everton FC",
       "away": "Liverpool FC",
       "score": "1-1",
-      "pick": "H",
+      "pick": "A",
       "result": "D",
-      "p_actual": 0.266
+      "p_actual": 0.28
     },
     {
+      "id": 560657,
       "date": "2026-11-29T14:05:00Z",
       "home": "Fulham FC",
       "away": "AFC Bournemouth",
       "score": "1-2",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.317
+      "p_actual": 0.376
     },
     {
+      "id": 560659,
       "date": "2026-11-29T14:05:00Z",
       "home": "Brighton & Hove Albion FC",
       "away": "Newcastle United FC",
       "score": "0-1",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.239
+      "p_actual": 0.219
     },
     {
+      "id": 560660,
       "date": "2026-11-29T14:05:00Z",
       "home": "Sunderland AFC",
       "away": "Tottenham Hotspur FC",
       "score": "0-2",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.316
+      "p_actual": 0.246
     },
     {
+      "id": 560661,
       "date": "2026-11-29T14:05:00Z",
       "home": "Crystal Palace FC",
       "away": "Hull City AFC",
       "score": "2-3",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.337
+      "p_actual": 0.349
     },
     {
+      "id": 560654,
       "date": "2026-11-29T16:30:00Z",
       "home": "Arsenal FC",
       "away": "Manchester City FC",
       "score": "2-2",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.208
+      "p_actual": 0.193
     },
     {
+      "id": 560668,
       "date": "2026-12-01T20:00:00Z",
       "home": "Coventry City FC",
       "away": "Ipswich Town FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.459
+      "p_actual": 0.622
     },
     {
+      "id": 560663,
       "date": "2026-12-02T19:30:00Z",
       "home": "Liverpool FC",
       "away": "Sunderland AFC",
       "score": "2-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.604
+      "p_actual": 0.663
     },
     {
+      "id": 560664,
       "date": "2026-12-02T19:30:00Z",
       "home": "Hull City AFC",
       "away": "Nottingham Forest FC",
       "score": "1-1",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.218
+      "p_actual": 0.225
     },
     {
+      "id": 560665,
       "date": "2026-12-02T19:30:00Z",
       "home": "Chelsea FC",
       "away": "Crystal Palace FC",
       "score": "2-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.556
+      "p_actual": 0.602
     },
     {
+      "id": 560669,
       "date": "2026-12-02T19:30:00Z",
       "home": "Manchester City FC",
       "away": "Leeds United FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.478
+      "p_actual": 0.646
     },
     {
+      "id": 560666,
       "date": "2026-12-02T20:15:00Z",
       "home": "Aston Villa FC",
       "away": "Everton FC",
       "score": "2-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.459
+      "p_actual": 0.562
     },
     {
+      "id": 560667,
       "date": "2026-12-02T20:15:00Z",
       "home": "Brentford FC",
       "away": "Arsenal FC",
       "score": "1-1",
-      "pick": "H",
+      "pick": "A",
       "result": "D",
-      "p_actual": 0.28
+      "p_actual": 0.226
     },
     {
+      "id": 560670,
       "date": "2026-12-02T20:15:00Z",
       "home": "Newcastle United FC",
       "away": "Manchester United FC",
       "score": "2-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.553
+      "p_actual": 0.452
     },
     {
+      "id": 560671,
       "date": "2026-12-02T20:15:00Z",
       "home": "AFC Bournemouth",
       "away": "Brighton & Hove Albion FC",
       "score": "0-0",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.24
+      "p_actual": 0.222
     },
     {
+      "id": 560662,
       "date": "2026-12-03T20:00:00Z",
       "home": "Tottenham Hotspur FC",
       "away": "Fulham FC",
       "score": "1-1",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.216
+      "p_actual": 0.264
     },
     {
+      "id": 560676,
       "date": "2026-12-05T12:30:00Z",
       "home": "Chelsea FC",
       "away": "Liverpool FC",
       "score": "3-0",
-      "pick": "H",
+      "pick": "A",
       "result": "H",
-      "p_actual": 0.377
+      "p_actual": 0.325
     },
     {
+      "id": 560674,
       "date": "2026-12-05T15:00:00Z",
       "home": "Leeds United FC",
       "away": "Ipswich Town FC",
       "score": "2-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.564
+      "p_actual": 0.724
     },
     {
+      "id": 560678,
       "date": "2026-12-05T15:00:00Z",
       "home": "AFC Bournemouth",
       "away": "Hull City AFC",
       "score": "0-2",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.263
+      "p_actual": 0.218
     },
     {
+      "id": 560679,
       "date": "2026-12-05T15:00:00Z",
       "home": "Aston Villa FC",
       "away": "Crystal Palace FC",
       "score": "3-3",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.181
+      "p_actual": 0.137
     },
     {
+      "id": 560673,
       "date": "2026-12-05T16:35:00Z",
       "home": "Manchester United FC",
       "away": "Coventry City FC",
       "score": "3-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.423
+      "p_actual": 0.541
     },
     {
+      "id": 560680,
       "date": "2026-12-05T17:30:00Z",
       "home": "Nottingham Forest FC",
       "away": "Brighton & Hove Albion FC",
       "score": "0-0",
-      "pick": "H",
+      "pick": "A",
       "result": "D",
-      "p_actual": 0.285
+      "p_actual": 0.296
     },
     {
+      "id": 560677,
       "date": "2026-12-05T20:00:00Z",
       "home": "Brentford FC",
       "away": "Manchester City FC",
       "score": "1-1",
-      "pick": "H",
+      "pick": "A",
       "result": "D",
-      "p_actual": 0.254
+      "p_actual": 0.272
     },
     {
+      "id": 560675,
       "date": "2026-12-06T14:00:00Z",
       "home": "Newcastle United FC",
       "away": "Sunderland AFC",
       "score": "0-1",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.232
+      "p_actual": 0.239
     },
     {
+      "id": 560681,
       "date": "2026-12-06T14:00:00Z",
       "home": "Everton FC",
       "away": "Fulham FC",
       "score": "2-2",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.227
+      "p_actual": 0.233
     },
     {
+      "id": 560672,
       "date": "2026-12-06T16:30:00Z",
       "home": "Tottenham Hotspur FC",
       "away": "Arsenal FC",
       "score": "1-1",
-      "pick": "H",
+      "pick": "A",
       "result": "D",
-      "p_actual": 0.296
+      "p_actual": 0.16
     },
     {
+      "id": 560686,
       "date": "2026-12-12T15:00:00Z",
       "home": "Ipswich Town FC",
       "away": "Newcastle United FC",
       "score": "0-3",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.324
+      "p_actual": 0.489
     },
     {
+      "id": 560690,
       "date": "2026-12-12T15:00:00Z",
       "home": "Liverpool FC",
       "away": "Leeds United FC",
       "score": "0-0",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.237
+      "p_actual": 0.203
     },
     {
+      "id": 560691,
       "date": "2026-12-12T15:00:00Z",
       "home": "Fulham FC",
       "away": "Brentford FC",
       "score": "0-2",
       "pick": "H",
       "result": "A",
-      "p_actual": 0.327
+      "p_actual": 0.35
     },
     {
+      "id": 560689,
       "date": "2026-12-12T17:30:00Z",
       "home": "Manchester City FC",
       "away": "Chelsea FC",
       "score": "3-3",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.214
+      "p_actual": 0.148
     },
     {
+      "id": 560682,
       "date": "2026-12-13T14:00:00Z",
       "home": "Sunderland AFC",
       "away": "Nottingham Forest FC",
       "score": "2-2",
       "pick": "H",
       "result": "D",
-      "p_actual": 0.256
+      "p_actual": 0.248
     },
     {
+      "id": 560685,
       "date": "2026-12-13T14:00:00Z",
       "home": "Brighton & Hove Albion FC",
       "away": "Everton FC",
       "score": "2-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.523
+      "p_actual": 0.575
     },
     {
+      "id": 560688,
       "date": "2026-12-13T14:00:00Z",
       "home": "Arsenal FC",
       "away": "AFC Bournemouth",
       "score": "4-1",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.562
+      "p_actual": 0.679
     },
     {
+      "id": 560687,
       "date": "2026-12-13T16:30:00Z",
       "home": "Coventry City FC",
       "away": "Aston Villa FC",
       "score": "0-6",
-      "pick": "H",
+      "pick": "A",
       "result": "A",
-      "p_actual": 0.326
+      "p_actual": 0.405
     },
     {
+      "id": 560683,
       "date": "2026-12-13T19:00:00Z",
       "home": "Crystal Palace FC",
       "away": "Manchester United FC",
       "score": "2-1",
-      "pick": "H",
+      "pick": "A",
       "result": "H",
-      "p_actual": 0.427
+      "p_actual": 0.32
     },
     {
+      "id": 560684,
       "date": "2026-12-14T20:00:00Z",
       "home": "Hull City AFC",
       "away": "Tottenham Hotspur FC",
       "score": "2-0",
       "pick": "H",
       "result": "H",
-      "p_actual": 0.489
+      "p_actual": 0.569
     }
   ]
 }

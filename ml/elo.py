@@ -1,14 +1,20 @@
+import glob
 import json
 import os
 from collections import defaultdict
+
 
 from model import K, START, expected, outcome_probs, result_code
 
 HISTORY_PATH = "site/history.json"
 
+past = []
+for p in sorted(glob.glob("data/matches_20*.json")):
+    with open(p) as f:
+        past += json.load(f)
 with open("data/matches.json") as f:
-    matches = json.load(f)
-matches.sort(key=lambda m: m["utcDate"])
+    current = json.load(f)
+matches = sorted(past + current, key=lambda m: m["utcDate"])
 
 # Load saved prediction history (empty the first time)
 if os.path.exists(HISTORY_PATH):
