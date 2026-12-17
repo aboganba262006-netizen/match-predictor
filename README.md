@@ -1,7 +1,82 @@
 # Match Predictor
 
-Predicts Premier League match outcomes using an Elo rating model.
+A web app that predicts Premier League match outcomes with an Elo rating model, tracks its own accuracy honestly, and updates itself every day.
 
-**Live demo:** https://match-predictor-site.vercel.app/
+**Live demo:** https://your-link.vercel.app
+
+![Predictions page](docs/predictions.png)
+![Track record page](docs/track-record.png)
+
+## What it does
+
+- Shows home / draw / away probabilities for upcoming matches
+- Saves every prediction before kickoff, then records the real result
+- Backtests the model on the current season, using only information available before each match
+- Refreshes automatically every day with no server to maintain
+
+## How it works
+
+```
+football-data.org API
+        |
+  GitHub Actions (daily)
+        |
+  ml/fetch_matches.py -> data/matches.json
+  ml/elo.py           -> site/predictions.json, site/history.json
+  ml/backtest.py      -> site/backtest.json
+        |
+  commit to repo -> Vercel redeploys the static site
+```
+
+- **Model:** Elo ratings with a home-advantage bonus. Win probability comes from the Elo formula, and the draw probability is a simple heuristic that peaks when teams are evenly matched.
+- **Warm-up:** ratings are first built from the two previous seasons, so the current season starts with meaningful values.
+- **Frontend:** plain HTML, CSS and JavaScript that reads the JSON files. No backend or database.
+
+## Results
+
+Walk-forward backtest on the current season (as of 17 Dec 2026, 150 matches):
+
+| | Accuracy | Log loss |
+|---|---|---|
+| This model | 45.3% | 1.057 |
+| Always pick home win | 42.0% | n/a |
+| Guess 1/3 each | n/a | 1.099 |
+
+The model beats the naive baselines slightly, but the sample is small and the margin is within noise. Football is hard to predict, and strong bookmaker models only reach roughly 50-55% accuracy. The live site shows current numbers, since the backtest reruns daily.
+
+## Limitations
+
+- The model almost never picks a draw, which is typical for this kind of model.
+- Newly promoted teams start at the default rating.
+- `K` and the home advantage are not tuned yet, since tuning on a small sample would just fit noise.
+
+## Roadmap
+
+- Goalscorer predictions (needs a player-level data source)
+- Tune model parameters on more seasons
+- Add more leagues
+- Tests and CI checks
+
+## Run locally
+
+```bash
+git clone https://github.com/aboganba262006-netizen/match-predictor.git
+cd match-predictor
+python3 -m venv .venv
+source .venv/bin/activate
+pip install requests pandas python-dotenv
+echo "FOOTBALL_DATA_TOKEN=your_key_here" > .env   # free key from football-data.org
+python3 ml/fetch_matches.py
+python3 ml/fetch_history.py
+python3 ml/elo.py
+python3 ml/backtest.py
+python3 -m http.server 8000 --directory site
+```
+
+Then open http://localhost:8000.
+
+## Disclaimer
+
+Predictions are for fun and learning, not betting advice.
 
 Football data provided by the Football-Data.org API.
