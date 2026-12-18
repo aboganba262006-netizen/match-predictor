@@ -43,6 +43,15 @@ Walk-forward backtest on the current season (as of 17 Dec 2026, 150 matches):
 | Guess 1/3 each | n/a | 1.099 |
 
 The model beats the naive baselines slightly, but the sample is small and the margin is within noise. Football is hard to predict, and strong bookmaker models only reach roughly 50-55% accuracy. The live site shows current numbers, since the backtest reruns daily.
+## Goalscorer predictions
+
+For each upcoming match the app lists the three players most likely to score.
+
+1. Estimate expected goals for each team from this season's attack and defence strength (shrunk toward the league average, since samples are small).
+2. Take each top-100 scorer's goals per match played and scale it by how this fixture's expected team goals compare to that team's average.
+3. Convert to the chance of scoring at least once: `1 - exp(-expected goals)`.
+
+**Limits:** it uses season totals only, so it doesn't know about injuries, suspensions, lineups or penalty takers, and it only covers players in the top-100 scorers list. The free API provides no per-match goal data, so this feature is an untested baseline.
 
 ## Limitations
 
@@ -52,7 +61,6 @@ The model beats the naive baselines slightly, but the sample is small and the ma
 
 ## Roadmap
 
-- Goalscorer predictions (needs a player-level data source)
 - Tune model parameters on more seasons
 - Add more leagues
 - Tests and CI checks
