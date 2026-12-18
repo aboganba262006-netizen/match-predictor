@@ -1,4 +1,5 @@
 # Match Predictor
+![Tests](https://github.com/aboganba262006-netizen/match-predictor/actions/workflows/tests.yml/badge.svg)
 
 A web app that predicts Premier League match outcomes with an Elo rating model, tracks its own accuracy honestly, and updates itself every day.
 
