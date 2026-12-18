@@ -21,7 +21,14 @@ jobs:
         run: python ml/fetch_matches.py
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+      - name: Fetch scorers
+        run: python ml/fetch_scorers.py
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
       - name: Build predictions
+        run: python ml/elo.py
+      - name: Goalscorer predictions
+        run: python ml/scorers.py
         run: python ml/elo.py
       - name: Backtest
         run: python ml/backtest.py
@@ -29,6 +36,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/matches.json site/predictions.json site/history.json site/backtest.json
+          git add data/matches.json data/scorers.json site/predictions.json site/history.json site/backtest.json
           git diff --staged --quiet || git commit -m "Update predictions"
           git push

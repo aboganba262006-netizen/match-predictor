@@ -60,6 +60,18 @@
           el("span", "", `Draw ${p.draw}%`),
           el("span", "", `Away ${p.away_win}%`));
         card.append(labels);
+        if (p.top_scorers && p.top_scorers.length) {
+          const sc = el("div", "scorers");
+          sc.append(el("div", "scorers-title", "Most likely to score"));
+          for (const s of p.top_scorers) {
+            const row = el("div", "scorer");
+            row.append(
+              el("span", "", `${s.name} (${s.team.replace(/ (AFC|FC)$/, "")})`),
+              el("span", "pct", `${s.prob}%`));
+            sc.append(row);
+          }
+          card.append(sc);
+        }
         list.append(card);
       }
     })

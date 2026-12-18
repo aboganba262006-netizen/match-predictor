@@ -9,7 +9,26 @@
     "away_win": 24,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 1.9,
+    "xg_away": 0.87,
+    "top_scorers": [
+      {
+        "name": "Keane Lewis-Potter",
+        "team": "Brentford FC",
+        "prob": 29
+      },
+      {
+        "name": "Kevin Schade",
+        "team": "Brentford FC",
+        "prob": 24
+      },
+      {
+        "name": "Thiago",
+        "team": "Brentford FC",
+        "prob": 22
+      }
+    ]
   },
   {
     "id": 560692,
@@ -21,7 +40,26 @@
     "away_win": 23,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 1.39,
+    "xg_away": 0.64,
+    "top_scorers": [
+      {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United FC",
+        "prob": 40
+      },
+      {
+        "name": "Noah Okafor",
+        "team": "Leeds United FC",
+        "prob": 29
+      },
+      {
+        "name": "Rodrigo Muniz",
+        "team": "Fulham FC",
+        "prob": 16
+      }
+    ]
   },
   {
     "id": 560696,
@@ -33,7 +71,26 @@
     "away_win": 18,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 1.54,
+    "xg_away": 1.2,
+    "top_scorers": [
+      {
+        "name": "Erling Haaland",
+        "team": "Manchester City FC",
+        "prob": 49
+      },
+      {
+        "name": "Oliver McBurnie",
+        "team": "Hull City AFC",
+        "prob": 35
+      },
+      {
+        "name": "Rayan Cherki",
+        "team": "Manchester City FC",
+        "prob": 24
+      }
+    ]
   },
   {
     "id": 560698,
@@ -45,7 +102,26 @@
     "away_win": 19,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 2.26,
+    "xg_away": 1.01,
+    "top_scorers": [
+      {
+        "name": "Marcus Tavernier",
+        "team": "AFC Bournemouth",
+        "prob": 48
+      },
+      {
+        "name": "Evanilson",
+        "team": "AFC Bournemouth",
+        "prob": 48
+      },
+      {
+        "name": "Justin Kluivert",
+        "team": "AFC Bournemouth",
+        "prob": 33
+      }
+    ]
   },
   {
     "id": 560700,
@@ -57,7 +133,26 @@
     "away_win": 17,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 1.21,
+    "xg_away": 0.78,
+    "top_scorers": [
+      {
+        "name": "Alexander Isak",
+        "team": "Liverpool FC",
+        "prob": 35
+      },
+      {
+        "name": "Dominik Szoboszlai",
+        "team": "Liverpool FC",
+        "prob": 18
+      },
+      {
+        "name": "V\u00edctor Mu\u00f1oz",
+        "team": "Liverpool FC",
+        "prob": 17
+      }
+    ]
   },
   {
     "id": 560693,
@@ -69,7 +164,26 @@
     "away_win": 12,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 2.71,
+    "xg_away": 0.69,
+    "top_scorers": [
+      {
+        "name": "Pascal Gro\u00df",
+        "team": "Brighton & Hove Albion FC",
+        "prob": 38
+      },
+      {
+        "name": "Jack Hinshelwood",
+        "team": "Brighton & Hove Albion FC",
+        "prob": 35
+      },
+      {
+        "name": "Charalampos Kostoulas",
+        "team": "Brighton & Hove Albion FC",
+        "prob": 32
+      }
+    ]
   },
   {
     "id": 560694,
@@ -81,7 +195,26 @@
     "away_win": 29,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 1.21,
+    "xg_away": 1.02,
+    "top_scorers": [
+      {
+        "name": "Thierno Barry",
+        "team": "Everton FC",
+        "prob": 34
+      },
+      {
+        "name": "Liam Delap",
+        "team": "Nottingham Forest FC",
+        "prob": 31
+      },
+      {
+        "name": "Morgan Gibbs-White",
+        "team": "Nottingham Forest FC",
+        "prob": 23
+      }
+    ]
   },
   {
     "id": 560697,
@@ -93,7 +226,26 @@
     "away_win": 24,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 1.61,
+    "xg_away": 1.29,
+    "top_scorers": [
+      {
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace FC",
+        "prob": 50
+      },
+      {
+        "name": "Brian Brobbey",
+        "team": "Sunderland AFC",
+        "prob": 49
+      },
+      {
+        "name": "Enzo Le F\u00e9e",
+        "team": "Sunderland AFC",
+        "prob": 40
+      }
+    ]
   },
   {
     "id": 560699,
@@ -105,7 +257,26 @@
     "away_win": 13,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 2.54,
+    "xg_away": 0.76,
+    "top_scorers": [
+      {
+        "name": "Bukayo Saka",
+        "team": "Arsenal FC",
+        "prob": 48
+      },
+      {
+        "name": "Kai Havertz",
+        "team": "Arsenal FC",
+        "prob": 40
+      },
+      {
+        "name": "Martin \u00d8degaard",
+        "team": "Arsenal FC",
+        "prob": 40
+      }
+    ]
   },
   {
     "id": 560701,
@@ -117,6 +288,25 @@
     "away_win": 33,
     "pick": "H",
     "result": null,
-    "score": null
+    "score": null,
+    "xg_home": 2.24,
+    "xg_away": 1.87,
+    "top_scorers": [
+      {
+        "name": "Jo\u00e3o Pedro",
+        "team": "Chelsea FC",
+        "prob": 61
+      },
+      {
+        "name": "Nicolas Jackson",
+        "team": "Aston Villa FC",
+        "prob": 49
+      },
+      {
+        "name": "Emanuel Emegha",
+        "team": "Chelsea FC",
+        "prob": 47
+      }
+    ]
   }
 ]
