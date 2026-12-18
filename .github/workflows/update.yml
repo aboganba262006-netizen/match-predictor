@@ -29,7 +29,6 @@ jobs:
         run: python ml/elo.py
       - name: Goalscorer predictions
         run: python ml/scorers.py
-        run: python ml/elo.py
       - name: Backtest
         run: python ml/backtest.py
       - name: Commit changes
