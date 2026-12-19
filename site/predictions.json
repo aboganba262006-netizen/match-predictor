@@ -16,7 +16,7 @@
       {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United FC",
-        "prob": 40
+        "prob": 38
       },
       {
         "name": "Noah Okafor",
@@ -26,7 +26,7 @@
       {
         "name": "Rodrigo Muniz",
         "team": "Fulham FC",
-        "prob": 16
+        "prob": 15
       }
     ]
   },
@@ -47,7 +47,7 @@
       {
         "name": "Erling Haaland",
         "team": "Manchester City FC",
-        "prob": 49
+        "prob": 46
       },
       {
         "name": "Oliver McBurnie",
@@ -57,7 +57,7 @@
       {
         "name": "Rayan Cherki",
         "team": "Manchester City FC",
-        "prob": 24
+        "prob": 23
       }
     ]
   },
@@ -78,17 +78,17 @@
       {
         "name": "Marcus Tavernier",
         "team": "AFC Bournemouth",
-        "prob": 48
+        "prob": 45
       },
       {
         "name": "Evanilson",
         "team": "AFC Bournemouth",
-        "prob": 48
+        "prob": 45
       },
       {
         "name": "Justin Kluivert",
         "team": "AFC Bournemouth",
-        "prob": 33
+        "prob": 31
       }
     ]
   },
@@ -293,14 +293,14 @@
     "xg_away": 1.24,
     "top_scorers": [
       {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United FC",
-        "prob": 37
-      },
-      {
         "name": "Nicolas Jackson",
         "team": "Aston Villa FC",
         "prob": 36
+      },
+      {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United FC",
+        "prob": 35
       },
       {
         "name": "Alysson",

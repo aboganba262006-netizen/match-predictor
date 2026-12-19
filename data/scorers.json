@@ -3,7 +3,7 @@
     "name": "Erling Haaland",
     "team": "Manchester City FC",
     "goals": 13,
-    "played": 15,
+    "played": 16,
     "penalties": 1
   },
   {
@@ -12,6 +12,13 @@
     "goals": 9,
     "played": 14,
     "penalties": 0
+  },
+  {
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "goals": 8,
+    "played": 16,
+    "penalties": 1
   },
   {
     "name": "Thierno Barry",
@@ -31,13 +38,6 @@
     "name": "Dominic Calvert-Lewin",
     "team": "Leeds United FC",
     "goals": 7,
-    "played": 15,
-    "penalties": 1
-  },
-  {
-    "name": "Harvey Barnes",
-    "team": "Newcastle United FC",
-    "goals": 7,
     "played": 16,
     "penalties": 1
   },
@@ -52,7 +52,7 @@
     "name": "Marcus Tavernier",
     "team": "AFC Bournemouth",
     "goals": 6,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -73,7 +73,7 @@
     "name": "Evanilson",
     "team": "AFC Bournemouth",
     "goals": 6,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -108,7 +108,7 @@
     "name": "Rayan Cherki",
     "team": "Manchester City FC",
     "goals": 5,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -171,7 +171,7 @@
     "name": "Mohamed Belloumi",
     "team": "Hull City AFC",
     "goals": 4,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -192,14 +192,14 @@
     "name": "Jack Rudoni",
     "team": "Coventry City FC",
     "goals": 4,
-    "played": 15,
+    "played": 16,
     "penalties": 2
   },
   {
     "name": "Rodrigo Muniz",
     "team": "Fulham FC",
     "goals": 4,
-    "played": 15,
+    "played": 16,
     "penalties": 1
   },
   {
@@ -304,7 +304,7 @@
     "name": "Justin Kluivert",
     "team": "AFC Bournemouth",
     "goals": 3,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -339,7 +339,7 @@
     "name": "Enzo Fern\u00e1ndez",
     "team": "Manchester City FC",
     "goals": 3,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -382,6 +382,13 @@
     "team": "Liverpool FC",
     "goals": 3,
     "played": 15,
+    "penalties": 0
+  },
+  {
+    "name": "Matias Fernandez-Pardo",
+    "team": "Newcastle United FC",
+    "goals": 3,
+    "played": 10,
     "penalties": 0
   },
   {
@@ -430,7 +437,7 @@
     "name": "Jayden Bogle",
     "team": "Leeds United FC",
     "goals": 2,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -479,7 +486,7 @@
     "name": "Antoine Semenyo",
     "team": "Manchester City FC",
     "goals": 2,
-    "played": 10,
+    "played": 11,
     "penalties": 0
   },
   {
@@ -542,7 +549,7 @@
     "name": "Tatsuhiro Sakamoto",
     "team": "Coventry City FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -570,7 +577,7 @@
     "name": "Sean Longstaff",
     "team": "Leeds United FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -591,7 +598,7 @@
     "name": "Brandon Thomas-Asante",
     "team": "Coventry City FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -616,24 +623,17 @@
     "penalties": 0
   },
   {
-    "name": "Matias Fernandez-Pardo",
-    "team": "Newcastle United FC",
-    "goals": 2,
-    "played": 10,
-    "penalties": 0
-  },
-  {
     "name": "Semi Ajayi",
     "team": "Hull City AFC",
     "goals": 1,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Nobel Mendy",
     "team": "Hull City AFC",
     "goals": 1,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -647,7 +647,7 @@
     "name": "Anton Stach",
     "team": "Leeds United FC",
     "goals": 1,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -661,14 +661,14 @@
     "name": "Marc Gu\u00e9hi",
     "team": "Manchester City FC",
     "goals": 1,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Jo\u0161ko Gvardiol",
     "team": "Manchester City FC",
     "goals": 1,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -682,14 +682,14 @@
     "name": "Gonzalo Garc\u00eda",
     "team": "Fulham FC",
     "goals": 1,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Alex Scott",
     "team": "AFC Bournemouth",
     "goals": 1,
-    "played": 11,
+    "played": 12,
     "penalties": 0
   },
   {
