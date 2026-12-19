@@ -54,6 +54,12 @@ For each upcoming match the app lists the three players most likely to score.
 
 **Limits:** it uses season totals only, so it doesn't know about injuries, suspensions, lineups or penalty takers, and it only covers players in the top-100 scorers list. The free API provides no per-match goal data, so this feature is an untested baseline.
 
+## Model tuning
+
+Elo settings (K, home advantage, draw rate) were tuned with a walk-forward search over 12 seasons of historical results from football-data.co.uk, used only for tuning. Settings were chosen on the 2016-2024 seasons and then checked once on the held-out 2025-26 seasons. On those, log loss improved from 1.061 to 1.051 (guessing 1/3 each scores 1.099), and accuracy was 47.2% against 42.5% for always picking the home team. The main change was a smaller home advantage (65 to 40 Elo points) and a higher draw rate (0.30 to 0.34).
+
+A calibration check over 11 seasons found predicted outcome rates close to the actual ones (home 43.2% vs 44.5%, draw 23.5% vs 23.5%, away 33.3% vs 32.0%). Alternatives (a goal-margin bonus, shrinking ratings between seasons, lower starting ratings for promoted teams) were checked season by season, and none improved the model reliably, so it stays simple.
+
 ## Limitations
 
 - The model almost never picks a draw, which is typical for this kind of model.
