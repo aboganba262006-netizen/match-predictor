@@ -35,6 +35,13 @@
     "penalties": 1
   },
   {
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "goals": 7,
+    "played": 16,
+    "penalties": 1
+  },
+  {
     "name": "Oliver McBurnie",
     "team": "Hull City AFC",
     "goals": 7,
@@ -54,13 +61,6 @@
     "goals": 6,
     "played": 15,
     "penalties": 0
-  },
-  {
-    "name": "Harvey Barnes",
-    "team": "Newcastle United FC",
-    "goals": 6,
-    "played": 15,
-    "penalties": 1
   },
   {
     "name": "Alysson",
@@ -94,7 +94,7 @@
     "name": "Keane Lewis-Potter",
     "team": "Brentford FC",
     "goals": 5,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -157,7 +157,7 @@
     "name": "Kevin Schade",
     "team": "Brentford FC",
     "goals": 4,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -227,7 +227,7 @@
     "name": "Vitaly Janelt",
     "team": "Brentford FC",
     "goals": 3,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -325,7 +325,7 @@
     "name": "Thiago",
     "team": "Brentford FC",
     "goals": 3,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -371,6 +371,13 @@
     "penalties": 0
   },
   {
+    "name": "Dango Ouattara",
+    "team": "Brentford FC",
+    "goals": 3,
+    "played": 16,
+    "penalties": 0
+  },
+  {
     "name": "Florian Wirtz",
     "team": "Liverpool FC",
     "goals": 3,
@@ -395,14 +402,14 @@
     "name": "Anthony Elanga",
     "team": "Newcastle United FC",
     "goals": 2,
-    "played": 10,
+    "played": 11,
     "penalties": 0
   },
   {
     "name": "Joe Willock",
     "team": "Newcastle United FC",
     "goals": 2,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -451,14 +458,14 @@
     "name": "Jaidon Anthony",
     "team": "Brentford FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Fabio Carvalho",
     "team": "Brentford FC",
     "goals": 2,
-    "played": 11,
+    "played": 12,
     "penalties": 0
   },
   {
@@ -493,7 +500,7 @@
     "name": "Kristoffer Ajer",
     "team": "Brentford FC",
     "goals": 2,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -527,13 +534,6 @@
   {
     "name": "Gabriel Magalh\u00e3es",
     "team": "Arsenal FC",
-    "goals": 2,
-    "played": 15,
-    "penalties": 0
-  },
-  {
-    "name": "Dango Ouattara",
-    "team": "Brentford FC",
     "goals": 2,
     "played": 15,
     "penalties": 0
@@ -619,7 +619,7 @@
     "name": "Matias Fernandez-Pardo",
     "team": "Newcastle United FC",
     "goals": 2,
-    "played": 9,
+    "played": 10,
     "penalties": 0
   },
   {
@@ -654,7 +654,7 @@
     "name": "Michael Kayode",
     "team": "Brentford FC",
     "goals": 1,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {

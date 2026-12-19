@@ -1,36 +1,5 @@
 [
   {
-    "id": 560695,
-    "date": "2026-12-19T12:30:00Z",
-    "home": "Brentford FC",
-    "away": "Newcastle United FC",
-    "home_win": 49,
-    "draw": 26,
-    "away_win": 25,
-    "pick": "H",
-    "result": null,
-    "score": null,
-    "xg_home": 1.9,
-    "xg_away": 0.87,
-    "top_scorers": [
-      {
-        "name": "Keane Lewis-Potter",
-        "team": "Brentford FC",
-        "prob": 29
-      },
-      {
-        "name": "Kevin Schade",
-        "team": "Brentford FC",
-        "prob": 24
-      },
-      {
-        "name": "Thiago",
-        "team": "Brentford FC",
-        "prob": 22
-      }
-    ]
-  },
-  {
     "id": 560692,
     "date": "2026-12-19T15:00:00Z",
     "home": "Leeds United FC",
@@ -306,6 +275,37 @@
         "name": "Emanuel Emegha",
         "team": "Chelsea FC",
         "prob": 47
+      }
+    ]
+  },
+  {
+    "id": 560702,
+    "date": "2026-12-26T12:30:00Z",
+    "home": "Aston Villa FC",
+    "away": "Leeds United FC",
+    "home_win": 47,
+    "draw": 27,
+    "away_win": 26,
+    "pick": "H",
+    "result": null,
+    "score": null,
+    "xg_home": 1.26,
+    "xg_away": 1.24,
+    "top_scorers": [
+      {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United FC",
+        "prob": 37
+      },
+      {
+        "name": "Nicolas Jackson",
+        "team": "Aston Villa FC",
+        "prob": 36
+      },
+      {
+        "name": "Alysson",
+        "team": "Aston Villa FC",
+        "prob": 26
       }
     ]
   }
