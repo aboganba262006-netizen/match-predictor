@@ -11,6 +11,8 @@ with open("data/scorers.json") as f:
     scorers = json.load(f)
 with open("site/predictions.json") as f:
     predictions = json.load(f)
+with open("site/history.json") as f:
+    history = json.load(f)
 
 # Team scoring and conceding this season
 gf, ga, games = defaultdict(int), defaultdict(int), defaultdict(int)
@@ -76,8 +78,15 @@ for p in predictions:
     p["xg_away"] = round(xg_away, 2)
     p["top_scorers"] = candidates[:3]
 
+    # Save the picks with the match so they are frozen once it is played
+    entry = history.get(str(p["id"]))
+    if entry is not None and entry["result"] is None:
+        entry["top_scorers"] = p["top_scorers"]
+
 with open("site/predictions.json", "w") as f:
     json.dump(predictions, f, indent=2)
+with open("site/history.json", "w") as f:
+    json.dump(history, f, indent=2)
 
 for p in predictions[:3]:
     print(f"{p['home']} vs {p['away']} (xG {p['xg_home']} - {p['xg_away']})")
