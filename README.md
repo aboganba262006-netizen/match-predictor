@@ -30,7 +30,7 @@ football-data.org API
 ```
 
 - **Model:** Elo ratings with a home-advantage bonus. Win probability comes from the Elo formula, and the draw probability is a simple heuristic that peaks when teams are evenly matched.
-- **Warm-up:** ratings are first built from the two previous seasons, so the current season starts with meaningful values.
+- **Warm-up:** ratings are first built from the three previous seasons, so the current season starts with meaningful values.
 - **Frontend:** plain HTML, CSS and JavaScript that reads the JSON files. No backend or database.
 
 ## Results
@@ -39,7 +39,7 @@ Walk-forward backtest on the current season (as of 17 Dec 2026, 150 matches):
 
 | | Accuracy | Log loss |
 |---|---|---|
-| This model | 45.3% | 1.057 |
+| This model | 48.0% | 1.043 |
 | Always pick home win | 42.0% | n/a |
 | Guess 1/3 each | n/a | 1.099 |
 

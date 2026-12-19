@@ -1,7 +1,7 @@
 import math
 from collections import defaultdict
 
-from model import MAX_DRAW, START, expected, outcome_probs, result_code, update_ratings
+from model import HOME_ADV, MAX_DRAW, START, expected, outcome_probs, result_code, update_ratings
 
 
 def test_stronger_team_is_favoured():
@@ -21,8 +21,8 @@ def test_probabilities_sum_to_one_and_are_valid():
 
 
 def test_draw_is_most_likely_when_teams_are_evenly_matched():
-    # Home rating 65 lower cancels the home advantage, so e = 0.5
-    _, pd_, _ = outcome_probs(1435, 1500)
+    # Home rating lower by exactly the home advantage, so e = 0.5
+    _, pd_, _ = outcome_probs(START - HOME_ADV, START)
     assert math.isclose(pd_, MAX_DRAW)
 
 
