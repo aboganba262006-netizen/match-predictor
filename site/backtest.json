@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 150,
-    "model_accuracy": 48.0,
-    "always_home_accuracy": 42.0,
-    "log_loss": 1.043,
+    "matches_evaluated": 151,
+    "model_accuracy": 47.7,
+    "always_home_accuracy": 41.7,
+    "log_loss": 1.045,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1507,6 +1507,16 @@
       "pick": "H",
       "result": "H",
       "p_actual": 0.489
+    },
+    {
+      "id": 560695,
+      "date": "2026-12-19T12:30:00Z",
+      "home": "Brentford FC",
+      "away": "Newcastle United FC",
+      "score": "1-4",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.253
     }
   ]
 }
