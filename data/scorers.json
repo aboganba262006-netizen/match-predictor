@@ -42,11 +42,25 @@
     "penalties": 0
   },
   {
+    "name": "Bruno Fernandes",
+    "team": "Manchester United FC",
+    "goals": 7,
+    "played": 16,
+    "penalties": 3
+  },
+  {
     "name": "Oliver McBurnie",
     "team": "Hull City AFC",
     "goals": 7,
     "played": 14,
     "penalties": 3
+  },
+  {
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "goals": 6,
+    "played": 16,
+    "penalties": 1
   },
   {
     "name": "Marcus Tavernier",
@@ -70,13 +84,6 @@
     "penalties": 2
   },
   {
-    "name": "Bruno Fernandes",
-    "team": "Manchester United FC",
-    "goals": 6,
-    "played": 16,
-    "penalties": 3
-  },
-  {
     "name": "Alysson",
     "team": "Aston Villa FC",
     "goals": 6,
@@ -89,13 +96,6 @@
     "goals": 6,
     "played": 16,
     "penalties": 0
-  },
-  {
-    "name": "Kai Havertz",
-    "team": "Arsenal FC",
-    "goals": 5,
-    "played": 16,
-    "penalties": 1
   },
   {
     "name": "Martin \u00d8degaard",

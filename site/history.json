@@ -517,14 +517,14 @@
     "score": null,
     "top_scorers": [
       {
+        "name": "Bruno Fernandes",
+        "team": "Manchester United FC",
+        "prob": 38
+      },
+      {
         "name": "Liam Delap",
         "team": "Nottingham Forest FC",
         "prob": 37
-      },
-      {
-        "name": "Bruno Fernandes",
-        "team": "Manchester United FC",
-        "prob": 33
       },
       {
         "name": "Bryan Mbeumo",
