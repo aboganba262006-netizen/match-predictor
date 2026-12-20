@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 151,
-    "model_accuracy": 47.7,
-    "always_home_accuracy": 41.7,
-    "log_loss": 1.045,
+    "matches_evaluated": 155,
+    "model_accuracy": 48.4,
+    "always_home_accuracy": 42.6,
+    "log_loss": 1.038,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1517,6 +1517,46 @@
       "pick": "H",
       "result": "A",
       "p_actual": 0.253
+    },
+    {
+      "id": 560692,
+      "date": "2026-12-19T15:00:00Z",
+      "home": "Leeds United FC",
+      "away": "Fulham FC",
+      "score": "3-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.52
+    },
+    {
+      "id": 560696,
+      "date": "2026-12-19T15:00:00Z",
+      "home": "Manchester City FC",
+      "away": "Hull City AFC",
+      "score": "2-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.645
+    },
+    {
+      "id": 560698,
+      "date": "2026-12-19T15:00:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
+      "score": "1-1",
+      "pick": "H",
+      "result": "D",
+      "p_actual": 0.201
+    },
+    {
+      "id": 560700,
+      "date": "2026-12-19T17:30:00Z",
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
+      "score": "2-1",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.641
     }
   ]
 }

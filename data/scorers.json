@@ -2,7 +2,14 @@
   {
     "name": "Erling Haaland",
     "team": "Manchester City FC",
-    "goals": 13,
+    "goals": 15,
+    "played": 16,
+    "penalties": 1
+  },
+  {
+    "name": "Dominic Calvert-Lewin",
+    "team": "Leeds United FC",
+    "goals": 9,
     "played": 16,
     "penalties": 1
   },
@@ -31,15 +38,8 @@
     "name": "Alexander Isak",
     "team": "Liverpool FC",
     "goals": 7,
-    "played": 14,
+    "played": 15,
     "penalties": 0
-  },
-  {
-    "name": "Dominic Calvert-Lewin",
-    "team": "Leeds United FC",
-    "goals": 7,
-    "played": 16,
-    "penalties": 1
   },
   {
     "name": "Oliver McBurnie",
@@ -196,6 +196,13 @@
     "penalties": 2
   },
   {
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur FC",
+    "goals": 4,
+    "played": 13,
+    "penalties": 0
+  },
+  {
     "name": "Rodrigo Muniz",
     "team": "Fulham FC",
     "goals": 4,
@@ -238,10 +245,17 @@
     "penalties": 0
   },
   {
+    "name": "Cody Gakpo",
+    "team": "Liverpool FC",
+    "goals": 3,
+    "played": 11,
+    "penalties": 0
+  },
+  {
     "name": "Dominik Szoboszlai",
     "team": "Liverpool FC",
     "goals": 3,
-    "played": 13,
+    "played": 14,
     "penalties": 1
   },
   {
@@ -262,7 +276,7 @@
     "name": "V\u00edctor Mu\u00f1oz",
     "team": "Liverpool FC",
     "goals": 3,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -364,15 +378,15 @@
     "penalties": 0
   },
   {
-    "name": "James Maddison",
-    "team": "Tottenham Hotspur FC",
+    "name": "Dango Ouattara",
+    "team": "Brentford FC",
     "goals": 3,
-    "played": 12,
+    "played": 16,
     "penalties": 0
   },
   {
-    "name": "Dango Ouattara",
-    "team": "Brentford FC",
+    "name": "Tatsuhiro Sakamoto",
+    "team": "Coventry City FC",
     "goals": 3,
     "played": 16,
     "penalties": 0
@@ -381,7 +395,7 @@
     "name": "Florian Wirtz",
     "team": "Liverpool FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -479,7 +493,7 @@
     "name": "Jan Paul van Hecke",
     "team": "Tottenham Hotspur FC",
     "goals": 2,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -514,7 +528,7 @@
     "name": "Dominic Solanke",
     "team": "Tottenham Hotspur FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -543,13 +557,6 @@
     "team": "Arsenal FC",
     "goals": 2,
     "played": 15,
-    "penalties": 0
-  },
-  {
-    "name": "Tatsuhiro Sakamoto",
-    "team": "Coventry City FC",
-    "goals": 2,
-    "played": 16,
     "penalties": 0
   },
   {
@@ -669,13 +676,6 @@
     "team": "Manchester City FC",
     "goals": 1,
     "played": 16,
-    "penalties": 0
-  },
-  {
-    "name": "Cody Gakpo",
-    "team": "Liverpool FC",
-    "goals": 1,
-    "played": 10,
     "penalties": 0
   },
   {
