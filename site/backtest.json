@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 158,
-    "model_accuracy": 48.7,
-    "always_home_accuracy": 43.0,
-    "log_loss": 1.035,
+    "matches_evaluated": 159,
+    "model_accuracy": 49.1,
+    "always_home_accuracy": 43.4,
+    "log_loss": 1.03,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1587,6 +1587,16 @@
       "pick": "H",
       "result": "D",
       "p_actual": 0.259
+    },
+    {
+      "id": 560699,
+      "date": "2026-12-20T16:30:00Z",
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
+      "score": "3-2",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.735
     }
   ]
 }
