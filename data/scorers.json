@@ -17,7 +17,7 @@
     "name": "Nicolas Jackson",
     "team": "Aston Villa FC",
     "goals": 9,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -26,6 +26,13 @@
     "goals": 8,
     "played": 16,
     "penalties": 1
+  },
+  {
+    "name": "Alysson",
+    "team": "Aston Villa FC",
+    "goals": 8,
+    "played": 15,
+    "penalties": 0
   },
   {
     "name": "Thierno Barry",
@@ -73,7 +80,7 @@
     "name": "Morgan Rogers",
     "team": "Chelsea FC",
     "goals": 6,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -82,13 +89,6 @@
     "goals": 6,
     "played": 16,
     "penalties": 2
-  },
-  {
-    "name": "Alysson",
-    "team": "Aston Villa FC",
-    "goals": 6,
-    "played": 14,
-    "penalties": 0
   },
   {
     "name": "Evanilson",
@@ -115,7 +115,7 @@
     "name": "Jo\u00e3o Pedro",
     "team": "Chelsea FC",
     "goals": 5,
-    "played": 6,
+    "played": 7,
     "penalties": 0
   },
   {
@@ -157,7 +157,7 @@
     "name": "Cole Palmer",
     "team": "Chelsea FC",
     "goals": 4,
-    "played": 15,
+    "played": 16,
     "penalties": 1
   },
   {
@@ -297,7 +297,7 @@
     "name": "Pedro Neto",
     "team": "Chelsea FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -353,7 +353,7 @@
     "name": "Johan Manzambi",
     "team": "Aston Villa FC",
     "goals": 3,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -514,14 +514,14 @@
     "name": "Jordan Henderson",
     "team": "Chelsea FC",
     "goals": 2,
-    "played": 10,
+    "played": 11,
     "penalties": 0
   },
   {
     "name": "John McGinn",
     "team": "Aston Villa FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 1
   },
   {
@@ -598,7 +598,7 @@
     "name": "Jo\u00e3o Gomes",
     "team": "Aston Villa FC",
     "goals": 2,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -612,21 +612,21 @@
     "name": "Levi Colwill",
     "team": "Chelsea FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Estevao",
     "team": "Chelsea FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Brian Madjo",
     "team": "Aston Villa FC",
     "goals": 2,
-    "played": 9,
+    "played": 10,
     "penalties": 0
   },
   {

@@ -1,63 +1,32 @@
 [
   {
-    "id": 560701,
-    "date": "2026-12-21T20:00:00Z",
-    "home": "Chelsea FC",
-    "away": "Aston Villa FC",
-    "home_win": 33,
-    "draw": 34,
-    "away_win": 33,
-    "pick": "D",
-    "result": null,
-    "score": null,
-    "xg_home": 2.24,
-    "xg_away": 1.83,
-    "top_scorers": [
-      {
-        "name": "Jo\u00e3o Pedro",
-        "team": "Chelsea FC",
-        "prob": 61
-      },
-      {
-        "name": "Nicolas Jackson",
-        "team": "Aston Villa FC",
-        "prob": 48
-      },
-      {
-        "name": "Emanuel Emegha",
-        "team": "Chelsea FC",
-        "prob": 47
-      }
-    ]
-  },
-  {
     "id": 560702,
     "date": "2026-12-26T12:30:00Z",
     "home": "Aston Villa FC",
     "away": "Leeds United FC",
-    "home_win": 46,
-    "draw": 27,
-    "away_win": 27,
+    "home_win": 48,
+    "draw": 26,
+    "away_win": 26,
     "pick": "H",
     "result": null,
     "score": null,
-    "xg_home": 1.2,
-    "xg_away": 1.29,
+    "xg_home": 1.21,
+    "xg_away": 1.24,
     "top_scorers": [
       {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United FC",
-        "prob": 41
+        "prob": 40
       },
       {
         "name": "Nicolas Jackson",
         "team": "Aston Villa FC",
-        "prob": 35
+        "prob": 33
       },
       {
         "name": "Alysson",
         "team": "Aston Villa FC",
-        "prob": 25
+        "prob": 30
       }
     ]
   },
@@ -72,8 +41,8 @@
     "pick": "H",
     "result": null,
     "score": null,
-    "xg_home": 1.44,
-    "xg_away": 0.87,
+    "xg_home": 1.43,
+    "xg_away": 0.88,
     "top_scorers": [
       {
         "name": "Thierno Barry",
@@ -104,7 +73,7 @@
     "result": null,
     "score": null,
     "xg_home": 0.68,
-    "xg_away": 1.67,
+    "xg_away": 1.68,
     "top_scorers": [
       {
         "name": "Pascal Gro\u00df",
@@ -114,7 +83,7 @@
       {
         "name": "Jack Hinshelwood",
         "team": "Brighton & Hove Albion FC",
-        "prob": 20
+        "prob": 21
       },
       {
         "name": "Charalampos Kostoulas",
@@ -135,7 +104,7 @@
     "result": null,
     "score": null,
     "xg_home": 1.24,
-    "xg_away": 0.97,
+    "xg_away": 0.98,
     "top_scorers": [
       {
         "name": "James Maddison",
@@ -166,12 +135,12 @@
     "result": null,
     "score": null,
     "xg_home": 1.06,
-    "xg_away": 2.18,
+    "xg_away": 2.2,
     "top_scorers": [
       {
         "name": "Keane Lewis-Potter",
         "team": "Brentford FC",
-        "prob": 31
+        "prob": 32
       },
       {
         "name": "Kevin Schade",
@@ -196,8 +165,8 @@
     "pick": "A",
     "result": null,
     "score": null,
-    "xg_home": 1.19,
-    "xg_away": 0.96,
+    "xg_home": 1.18,
+    "xg_away": 0.97,
     "top_scorers": [
       {
         "name": "Oliver McBurnie",
@@ -212,7 +181,7 @@
       {
         "name": "Mohamed Belloumi",
         "team": "Hull City AFC",
-        "prob": 21
+        "prob": 20
       }
     ]
   },
@@ -227,8 +196,8 @@
     "pick": "A",
     "result": null,
     "score": null,
-    "xg_home": 1.62,
-    "xg_away": 1.56,
+    "xg_home": 1.61,
+    "xg_away": 1.57,
     "top_scorers": [
       {
         "name": "Erling Haaland",
@@ -252,29 +221,29 @@
     "date": "2026-12-27T14:00:00Z",
     "home": "Coventry City FC",
     "away": "Chelsea FC",
-    "home_win": 29,
-    "draw": 30,
-    "away_win": 40,
+    "home_win": 30,
+    "draw": 31,
+    "away_win": 38,
     "pick": "A",
     "result": null,
     "score": null,
-    "xg_home": 1.54,
-    "xg_away": 2.31,
+    "xg_home": 1.55,
+    "xg_away": 2.21,
     "top_scorers": [
       {
         "name": "Jo\u00e3o Pedro",
         "team": "Chelsea FC",
-        "prob": 62
+        "prob": 57
       },
       {
         "name": "Emanuel Emegha",
         "team": "Chelsea FC",
-        "prob": 48
+        "prob": 49
       },
       {
         "name": "Morgan Rogers",
         "team": "Chelsea FC",
-        "prob": 37
+        "prob": 36
       }
     ]
   },
@@ -289,8 +258,8 @@
     "pick": "H",
     "result": null,
     "score": null,
-    "xg_home": 1.41,
-    "xg_away": 1.43,
+    "xg_home": 1.4,
+    "xg_away": 1.44,
     "top_scorers": [
       {
         "name": "Liam Delap",
@@ -306,6 +275,37 @@
         "name": "Dan Ndoye",
         "team": "Nottingham Forest FC",
         "prob": 29
+      }
+    ]
+  },
+  {
+    "id": 560704,
+    "date": "2026-12-27T19:00:00Z",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "home_win": 13,
+    "draw": 14,
+    "away_win": 73,
+    "pick": "A",
+    "result": null,
+    "score": null,
+    "xg_home": 1.07,
+    "xg_away": 2.29,
+    "top_scorers": [
+      {
+        "name": "Bukayo Saka",
+        "team": "Arsenal FC",
+        "prob": 43
+      },
+      {
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace FC",
+        "prob": 39
+      },
+      {
+        "name": "Kai Havertz",
+        "team": "Arsenal FC",
+        "prob": 39
       }
     ]
   }

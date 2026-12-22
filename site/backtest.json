@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 159,
-    "model_accuracy": 49.1,
-    "always_home_accuracy": 43.4,
-    "log_loss": 1.03,
+    "matches_evaluated": 160,
+    "model_accuracy": 48.8,
+    "always_home_accuracy": 43.1,
+    "log_loss": 1.031,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1597,6 +1597,16 @@
       "pick": "H",
       "result": "H",
       "p_actual": 0.735
+    },
+    {
+      "id": 560701,
+      "date": "2026-12-21T20:00:00Z",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "score": "0-2",
+      "pick": "D",
+      "result": "A",
+      "p_actual": 0.334
     }
   ]
 }

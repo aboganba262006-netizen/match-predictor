@@ -252,8 +252,8 @@
     "draw": 34,
     "away_win": 33,
     "pick": "D",
-    "result": null,
-    "score": null,
+    "result": "A",
+    "score": "0-2",
     "top_scorers": [
       {
         "name": "Jo\u00e3o Pedro",
@@ -277,9 +277,9 @@
     "date": "2026-12-26T12:30:00Z",
     "home": "Aston Villa FC",
     "away": "Leeds United FC",
-    "home_win": 46,
-    "draw": 27,
-    "away_win": 27,
+    "home_win": 48,
+    "draw": 26,
+    "away_win": 26,
     "pick": "H",
     "result": null,
     "score": null,
@@ -287,17 +287,17 @@
       {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United FC",
-        "prob": 41
+        "prob": 40
       },
       {
         "name": "Nicolas Jackson",
         "team": "Aston Villa FC",
-        "prob": 35
+        "prob": 33
       },
       {
         "name": "Alysson",
         "team": "Aston Villa FC",
-        "prob": 25
+        "prob": 30
       }
     ]
   },
@@ -350,7 +350,7 @@
       {
         "name": "Jack Hinshelwood",
         "team": "Brighton & Hove Albion FC",
-        "prob": 20
+        "prob": 21
       },
       {
         "name": "Charalampos Kostoulas",
@@ -403,7 +403,7 @@
       {
         "name": "Keane Lewis-Potter",
         "team": "Brentford FC",
-        "prob": 31
+        "prob": 32
       },
       {
         "name": "Kevin Schade",
@@ -442,7 +442,7 @@
       {
         "name": "Mohamed Belloumi",
         "team": "Hull City AFC",
-        "prob": 21
+        "prob": 20
       }
     ]
   },
@@ -480,9 +480,9 @@
     "date": "2026-12-27T14:00:00Z",
     "home": "Coventry City FC",
     "away": "Chelsea FC",
-    "home_win": 29,
-    "draw": 30,
-    "away_win": 40,
+    "home_win": 30,
+    "draw": 31,
+    "away_win": 38,
     "pick": "A",
     "result": null,
     "score": null,
@@ -490,17 +490,17 @@
       {
         "name": "Jo\u00e3o Pedro",
         "team": "Chelsea FC",
-        "prob": 62
+        "prob": 57
       },
       {
         "name": "Emanuel Emegha",
         "team": "Chelsea FC",
-        "prob": 48
+        "prob": 49
       },
       {
         "name": "Morgan Rogers",
         "team": "Chelsea FC",
-        "prob": 37
+        "prob": 36
       }
     ]
   },
@@ -543,7 +543,24 @@
     "away_win": 73,
     "pick": "A",
     "result": null,
-    "score": null
+    "score": null,
+    "top_scorers": [
+      {
+        "name": "Bukayo Saka",
+        "team": "Arsenal FC",
+        "prob": 43
+      },
+      {
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace FC",
+        "prob": 39
+      },
+      {
+        "name": "Kai Havertz",
+        "team": "Arsenal FC",
+        "prob": 39
+      }
+    ]
   },
   "560716": {
     "id": 560716,
@@ -646,9 +663,9 @@
     "date": "2026-12-30T20:15:00Z",
     "home": "Aston Villa FC",
     "away": "Liverpool FC",
-    "home_win": 35,
-    "draw": 33,
-    "away_win": 32,
+    "home_win": 37,
+    "draw": 32,
+    "away_win": 31,
     "pick": "H",
     "result": null,
     "score": null
@@ -658,9 +675,9 @@
     "date": "2026-12-30T20:15:00Z",
     "home": "Ipswich Town FC",
     "away": "Chelsea FC",
-    "home_win": 21,
-    "draw": 21,
-    "away_win": 58,
+    "home_win": 22,
+    "draw": 22,
+    "away_win": 56,
     "pick": "A",
     "result": null,
     "score": null
@@ -754,9 +771,9 @@
     "date": "2027-01-02T17:30:00Z",
     "home": "AFC Bournemouth",
     "away": "Aston Villa FC",
-    "home_win": 38,
-    "draw": 32,
-    "away_win": 31,
+    "home_win": 36,
+    "draw": 33,
+    "away_win": 32,
     "pick": "H",
     "result": null,
     "score": null
@@ -766,9 +783,9 @@
     "date": "2027-01-03T14:00:00Z",
     "home": "Chelsea FC",
     "away": "Newcastle United FC",
-    "home_win": 41,
-    "draw": 30,
-    "away_win": 29,
+    "home_win": 39,
+    "draw": 31,
+    "away_win": 30,
     "pick": "H",
     "result": null,
     "score": null
@@ -826,9 +843,9 @@
     "date": "2027-01-05T19:30:00Z",
     "home": "Everton FC",
     "away": "Aston Villa FC",
-    "home_win": 28,
-    "draw": 29,
-    "away_win": 43,
+    "home_win": 27,
+    "draw": 28,
+    "away_win": 45,
     "pick": "A",
     "result": null,
     "score": null
@@ -862,9 +879,9 @@
     "date": "2027-01-06T19:30:00Z",
     "home": "Crystal Palace FC",
     "away": "Chelsea FC",
-    "home_win": 28,
-    "draw": 29,
-    "away_win": 43,
+    "home_win": 29,
+    "draw": 30,
+    "away_win": 41,
     "pick": "A",
     "result": null,
     "score": null
@@ -934,9 +951,9 @@
     "date": "2027-01-16T15:00:00Z",
     "home": "Chelsea FC",
     "away": "Sunderland AFC",
-    "home_win": 50,
-    "draw": 25,
-    "away_win": 24,
+    "home_win": 49,
+    "draw": 26,
+    "away_win": 25,
     "pick": "H",
     "result": null,
     "score": null
@@ -982,9 +999,9 @@
     "date": "2027-01-16T17:30:00Z",
     "home": "Aston Villa FC",
     "away": "Manchester United FC",
-    "home_win": 53,
-    "draw": 24,
-    "away_win": 23,
+    "home_win": 55,
+    "draw": 23,
+    "away_win": 22,
     "pick": "H",
     "result": null,
     "score": null
@@ -1042,9 +1059,9 @@
     "date": "2027-01-23T15:00:00Z",
     "home": "Fulham FC",
     "away": "Aston Villa FC",
-    "home_win": 27,
-    "draw": 28,
-    "away_win": 45,
+    "home_win": 26,
+    "draw": 27,
+    "away_win": 47,
     "pick": "A",
     "result": null,
     "score": null
@@ -1138,9 +1155,9 @@
     "date": "2027-01-25T20:00:00Z",
     "home": "Leeds United FC",
     "away": "Chelsea FC",
-    "home_win": 43,
-    "draw": 29,
-    "away_win": 28,
+    "home_win": 45,
+    "draw": 28,
+    "away_win": 27,
     "pick": "H",
     "result": null,
     "score": null
@@ -1174,8 +1191,8 @@
     "date": "2027-01-30T15:00:00Z",
     "home": "Aston Villa FC",
     "away": "Ipswich Town FC",
-    "home_win": 75,
-    "draw": 13,
+    "home_win": 76,
+    "draw": 12,
     "away_win": 12,
     "pick": "H",
     "result": null,
@@ -1186,9 +1203,9 @@
     "date": "2027-01-30T17:30:00Z",
     "home": "Chelsea FC",
     "away": "Nottingham Forest FC",
-    "home_win": 48,
-    "draw": 27,
-    "away_win": 26,
+    "home_win": 46,
+    "draw": 28,
+    "away_win": 27,
     "pick": "H",
     "result": null,
     "score": null
@@ -1294,9 +1311,9 @@
     "date": "2027-02-06T15:00:00Z",
     "home": "Sunderland AFC",
     "away": "Aston Villa FC",
-    "home_win": 28,
-    "draw": 29,
-    "away_win": 43,
+    "home_win": 27,
+    "draw": 28,
+    "away_win": 45,
     "pick": "A",
     "result": null,
     "score": null
@@ -1366,9 +1383,9 @@
     "date": "2027-02-06T15:00:00Z",
     "home": "Manchester United FC",
     "away": "Chelsea FC",
-    "home_win": 36,
+    "home_win": 38,
     "draw": 32,
-    "away_win": 32,
+    "away_win": 31,
     "pick": "H",
     "result": null,
     "score": null
@@ -1426,9 +1443,9 @@
     "date": "2027-02-10T20:00:00Z",
     "home": "Aston Villa FC",
     "away": "AFC Bournemouth",
-    "home_win": 44,
-    "draw": 29,
-    "away_win": 28,
+    "home_win": 46,
+    "draw": 28,
+    "away_win": 27,
     "pick": "H",
     "result": null,
     "score": null
@@ -1450,9 +1467,9 @@
     "date": "2027-02-10T20:00:00Z",
     "home": "Newcastle United FC",
     "away": "Chelsea FC",
-    "home_win": 40,
-    "draw": 30,
-    "away_win": 29,
+    "home_win": 42,
+    "draw": 29,
+    "away_win": 28,
     "pick": "H",
     "result": null,
     "score": null
@@ -1546,8 +1563,8 @@
     "date": "2027-02-20T15:00:00Z",
     "home": "Chelsea FC",
     "away": "Ipswich Town FC",
-    "home_win": 70,
-    "draw": 15,
+    "home_win": 69,
+    "draw": 16,
     "away_win": 15,
     "pick": "H",
     "result": null,
@@ -1618,10 +1635,10 @@
     "date": "2027-02-20T15:00:00Z",
     "home": "Leeds United FC",
     "away": "Aston Villa FC",
-    "home_win": 35,
-    "draw": 33,
-    "away_win": 32,
-    "pick": "H",
+    "home_win": 33,
+    "draw": 34,
+    "away_win": 33,
+    "pick": "D",
     "result": null,
     "score": null
   },
@@ -1702,9 +1719,9 @@
     "date": "2027-02-27T15:00:00Z",
     "home": "Aston Villa FC",
     "away": "Chelsea FC",
-    "home_win": 49,
-    "draw": 26,
-    "away_win": 25,
+    "home_win": 52,
+    "draw": 24,
+    "away_win": 24,
     "pick": "H",
     "result": null,
     "score": null
@@ -1822,9 +1839,9 @@
     "date": "2027-03-03T20:00:00Z",
     "home": "Liverpool FC",
     "away": "Aston Villa FC",
-    "home_win": 46,
-    "draw": 27,
-    "away_win": 27,
+    "home_win": 44,
+    "draw": 28,
+    "away_win": 28,
     "pick": "H",
     "result": null,
     "score": null
@@ -1858,9 +1875,9 @@
     "date": "2027-03-03T20:00:00Z",
     "home": "Chelsea FC",
     "away": "Coventry City FC",
-    "home_win": 55,
-    "draw": 23,
-    "away_win": 22,
+    "home_win": 53,
+    "draw": 24,
+    "away_win": 23,
     "pick": "H",
     "result": null,
     "score": null
@@ -1942,9 +1959,9 @@
     "date": "2027-03-13T15:00:00Z",
     "home": "Chelsea FC",
     "away": "Arsenal FC",
-    "home_win": 20,
+    "home_win": 19,
     "draw": 20,
-    "away_win": 60,
+    "away_win": 61,
     "pick": "A",
     "result": null,
     "score": null
@@ -1954,9 +1971,9 @@
     "date": "2027-03-13T15:00:00Z",
     "home": "Aston Villa FC",
     "away": "Hull City AFC",
-    "home_win": 51,
-    "draw": 25,
-    "away_win": 24,
+    "home_win": 53,
+    "draw": 24,
+    "away_win": 23,
     "pick": "H",
     "result": null,
     "score": null
@@ -2062,9 +2079,9 @@
     "date": "2027-03-20T15:00:00Z",
     "home": "Hull City AFC",
     "away": "Chelsea FC",
-    "home_win": 38,
-    "draw": 32,
-    "away_win": 31,
+    "home_win": 40,
+    "draw": 31,
+    "away_win": 30,
     "pick": "H",
     "result": null,
     "score": null
@@ -2074,9 +2091,9 @@
     "date": "2027-03-20T15:00:00Z",
     "home": "Nottingham Forest FC",
     "away": "Aston Villa FC",
-    "home_win": 29,
-    "draw": 30,
-    "away_win": 40,
+    "home_win": 28,
+    "draw": 29,
+    "away_win": 42,
     "pick": "A",
     "result": null,
     "score": null
@@ -2146,9 +2163,9 @@
     "date": "2027-04-10T14:00:00Z",
     "home": "Chelsea FC",
     "away": "Fulham FC",
-    "home_win": 52,
-    "draw": 24,
-    "away_win": 24,
+    "home_win": 50,
+    "draw": 25,
+    "away_win": 25,
     "pick": "H",
     "result": null,
     "score": null
@@ -2218,9 +2235,9 @@
     "date": "2027-04-10T14:00:00Z",
     "home": "Aston Villa FC",
     "away": "Brighton & Hove Albion FC",
-    "home_win": 42,
-    "draw": 29,
-    "away_win": 29,
+    "home_win": 44,
+    "draw": 28,
+    "away_win": 28,
     "pick": "H",
     "result": null,
     "score": null
@@ -2230,9 +2247,9 @@
     "date": "2027-04-17T14:00:00Z",
     "home": "Brighton & Hove Albion FC",
     "away": "Chelsea FC",
-    "home_win": 47,
-    "draw": 27,
-    "away_win": 26,
+    "home_win": 49,
+    "draw": 26,
+    "away_win": 25,
     "pick": "H",
     "result": null,
     "score": null
@@ -2290,9 +2307,9 @@
     "date": "2027-04-17T14:00:00Z",
     "home": "Arsenal FC",
     "away": "Aston Villa FC",
-    "home_win": 66,
-    "draw": 17,
-    "away_win": 17,
+    "home_win": 64,
+    "draw": 18,
+    "away_win": 18,
     "pick": "H",
     "result": null,
     "score": null
@@ -2351,8 +2368,8 @@
     "home": "Chelsea FC",
     "away": "Manchester City FC",
     "home_win": 24,
-    "draw": 25,
-    "away_win": 50,
+    "draw": 24,
+    "away_win": 52,
     "pick": "A",
     "result": null,
     "score": null
@@ -2434,9 +2451,9 @@
     "date": "2027-04-24T14:00:00Z",
     "home": "Aston Villa FC",
     "away": "Coventry City FC",
-    "home_win": 62,
+    "home_win": 63,
     "draw": 19,
-    "away_win": 19,
+    "away_win": 18,
     "pick": "H",
     "result": null,
     "score": null
@@ -2542,9 +2559,9 @@
     "date": "2027-05-01T14:00:00Z",
     "home": "Liverpool FC",
     "away": "Chelsea FC",
-    "home_win": 54,
-    "draw": 24,
-    "away_win": 23,
+    "home_win": 55,
+    "draw": 23,
+    "away_win": 22,
     "pick": "H",
     "result": null,
     "score": null
@@ -2566,9 +2583,9 @@
     "date": "2027-05-01T14:00:00Z",
     "home": "Crystal Palace FC",
     "away": "Aston Villa FC",
-    "home_win": 24,
-    "draw": 25,
-    "away_win": 51,
+    "home_win": 23,
+    "draw": 24,
+    "away_win": 52,
     "pick": "A",
     "result": null,
     "score": null
@@ -2638,9 +2655,9 @@
     "date": "2027-05-08T14:00:00Z",
     "home": "Brentford FC",
     "away": "Aston Villa FC",
-    "home_win": 36,
-    "draw": 33,
-    "away_win": 32,
+    "home_win": 34,
+    "draw": 34,
+    "away_win": 33,
     "pick": "H",
     "result": null,
     "score": null
@@ -2674,9 +2691,9 @@
     "date": "2027-05-08T14:00:00Z",
     "home": "Tottenham Hotspur FC",
     "away": "Chelsea FC",
-    "home_win": 30,
-    "draw": 31,
-    "away_win": 40,
+    "home_win": 31,
+    "draw": 32,
+    "away_win": 38,
     "pick": "A",
     "result": null,
     "score": null
@@ -2746,9 +2763,9 @@
     "date": "2027-05-15T14:00:00Z",
     "home": "Aston Villa FC",
     "away": "Newcastle United FC",
-    "home_win": 49,
-    "draw": 26,
-    "away_win": 25,
+    "home_win": 51,
+    "draw": 25,
+    "away_win": 24,
     "pick": "H",
     "result": null,
     "score": null
@@ -2758,9 +2775,9 @@
     "date": "2027-05-15T14:00:00Z",
     "home": "Chelsea FC",
     "away": "Everton FC",
-    "home_win": 50,
-    "draw": 25,
-    "away_win": 25,
+    "home_win": 48,
+    "draw": 26,
+    "away_win": 26,
     "pick": "H",
     "result": null,
     "score": null
@@ -2902,9 +2919,9 @@
     "date": "2027-05-23T14:00:00Z",
     "home": "AFC Bournemouth",
     "away": "Chelsea FC",
-    "home_win": 46,
-    "draw": 28,
-    "away_win": 27,
+    "home_win": 47,
+    "draw": 27,
+    "away_win": 26,
     "pick": "H",
     "result": null,
     "score": null
@@ -2938,9 +2955,9 @@
     "date": "2027-05-23T14:00:00Z",
     "home": "Manchester City FC",
     "away": "Aston Villa FC",
-    "home_win": 57,
-    "draw": 22,
-    "away_win": 21,
+    "home_win": 55,
+    "draw": 23,
+    "away_win": 22,
     "pick": "H",
     "result": null,
     "score": null
@@ -2998,9 +3015,9 @@
     "date": "2027-05-30T15:00:00Z",
     "home": "Aston Villa FC",
     "away": "Tottenham Hotspur FC",
-    "home_win": 61,
-    "draw": 20,
-    "away_win": 19,
+    "home_win": 63,
+    "draw": 19,
+    "away_win": 18,
     "pick": "H",
     "result": null,
     "score": null
@@ -3046,9 +3063,9 @@
     "date": "2027-05-30T15:00:00Z",
     "home": "Chelsea FC",
     "away": "Brentford FC",
-    "home_win": 37,
-    "draw": 32,
-    "away_win": 31,
+    "home_win": 36,
+    "draw": 33,
+    "away_win": 32,
     "pick": "H",
     "result": null,
     "score": null
