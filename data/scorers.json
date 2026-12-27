@@ -2,9 +2,16 @@
   {
     "name": "Erling Haaland",
     "team": "Manchester City FC",
-    "goals": 15,
-    "played": 16,
+    "goals": 16,
+    "played": 17,
     "penalties": 1
+  },
+  {
+    "name": "Nicolas Jackson",
+    "team": "Aston Villa FC",
+    "goals": 10,
+    "played": 16,
+    "penalties": 0
   },
   {
     "name": "Dominic Calvert-Lewin",
@@ -14,17 +21,10 @@
     "penalties": 1
   },
   {
-    "name": "Nicolas Jackson",
-    "team": "Aston Villa FC",
-    "goals": 9,
-    "played": 16,
-    "penalties": 0
-  },
-  {
     "name": "Harvey Barnes",
     "team": "Newcastle United FC",
     "goals": 8,
-    "played": 16,
+    "played": 17,
     "penalties": 1
   },
   {
@@ -38,14 +38,14 @@
     "name": "Thierno Barry",
     "team": "Everton FC",
     "goals": 7,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Alexander Isak",
     "team": "Liverpool FC",
     "goals": 7,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -73,7 +73,7 @@
     "name": "Marcus Tavernier",
     "team": "AFC Bournemouth",
     "goals": 6,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -87,14 +87,14 @@
     "name": "Pascal Gro\u00df",
     "team": "Brighton & Hove Albion FC",
     "goals": 6,
-    "played": 16,
+    "played": 17,
     "penalties": 2
   },
   {
     "name": "Evanilson",
     "team": "AFC Bournemouth",
     "goals": 6,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -108,7 +108,14 @@
     "name": "Keane Lewis-Potter",
     "team": "Brentford FC",
     "goals": 5,
-    "played": 16,
+    "played": 17,
+    "penalties": 0
+  },
+  {
+    "name": "Jack Hinshelwood",
+    "team": "Brighton & Hove Albion FC",
+    "goals": 5,
+    "played": 12,
     "penalties": 0
   },
   {
@@ -122,7 +129,7 @@
     "name": "Rayan Cherki",
     "team": "Manchester City FC",
     "goals": 5,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -140,6 +147,20 @@
     "penalties": 0
   },
   {
+    "name": "Charalampos Kostoulas",
+    "team": "Brighton & Hove Albion FC",
+    "goals": 5,
+    "played": 17,
+    "penalties": 0
+  },
+  {
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur FC",
+    "goals": 5,
+    "played": 14,
+    "penalties": 0
+  },
+  {
     "name": "Jean-Philippe Mateta",
     "team": "Crystal Palace FC",
     "goals": 5,
@@ -150,7 +171,7 @@
     "name": "Kiernan Dewsbury Hall",
     "team": "Everton FC",
     "goals": 4,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -171,18 +192,18 @@
     "name": "Kevin Schade",
     "team": "Brentford FC",
     "goals": 4,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Mohamed Belloumi",
     "team": "Hull City AFC",
     "goals": 4,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
-    "name": "Charalampos Kostoulas",
+    "name": "Yasin Ayari",
     "team": "Brighton & Hove Albion FC",
     "goals": 4,
     "played": 16,
@@ -206,21 +227,14 @@
     "name": "Diego G\u00f3mez",
     "team": "Brighton & Hove Albion FC",
     "goals": 4,
-    "played": 16,
-    "penalties": 0
-  },
-  {
-    "name": "James Maddison",
-    "team": "Tottenham Hotspur FC",
-    "goals": 4,
-    "played": 13,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Rodrigo Muniz",
     "team": "Fulham FC",
     "goals": 4,
-    "played": 16,
+    "played": 17,
     "penalties": 1
   },
   {
@@ -248,14 +262,7 @@
     "name": "Vitaly Janelt",
     "team": "Brentford FC",
     "goals": 3,
-    "played": 15,
-    "penalties": 0
-  },
-  {
-    "name": "Jack Hinshelwood",
-    "team": "Brighton & Hove Albion FC",
-    "goals": 3,
-    "played": 11,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -269,7 +276,7 @@
     "name": "Dominik Szoboszlai",
     "team": "Liverpool FC",
     "goals": 3,
-    "played": 14,
+    "played": 15,
     "penalties": 1
   },
   {
@@ -283,14 +290,14 @@
     "name": "V\u00edctor Mu\u00f1oz",
     "team": "Liverpool FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Wilson Isidor",
     "team": "Sunderland AFC",
     "goals": 3,
-    "played": 13,
+    "played": 14,
     "penalties": 0
   },
   {
@@ -304,7 +311,7 @@
     "name": "Leif Davis",
     "team": "Ipswich Town FC",
     "goals": 3,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -325,7 +332,7 @@
     "name": "Justin Kluivert",
     "team": "AFC Bournemouth",
     "goals": 3,
-    "played": 13,
+    "played": 14,
     "penalties": 0
   },
   {
@@ -336,17 +343,10 @@
     "penalties": 0
   },
   {
-    "name": "Yasin Ayari",
-    "team": "Brighton & Hove Albion FC",
-    "goals": 3,
-    "played": 15,
-    "penalties": 0
-  },
-  {
     "name": "Thiago",
     "team": "Brentford FC",
     "goals": 3,
-    "played": 13,
+    "played": 14,
     "penalties": 0
   },
   {
@@ -360,7 +360,7 @@
     "name": "Enzo Fern\u00e1ndez",
     "team": "Manchester City FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -388,7 +388,7 @@
     "name": "Dango Ouattara",
     "team": "Brentford FC",
     "goals": 3,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -402,42 +402,49 @@
     "name": "Florian Wirtz",
     "team": "Liverpool FC",
     "goals": 3,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Matias Fernandez-Pardo",
     "team": "Newcastle United FC",
     "goals": 3,
-    "played": 10,
+    "played": 11,
+    "penalties": 0
+  },
+  {
+    "name": "Nilson Angulo",
+    "team": "Sunderland AFC",
+    "goals": 2,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Jack Clarke",
     "team": "Ipswich Town FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 1
   },
   {
     "name": "Maxim De Cuyper",
     "team": "Brighton & Hove Albion FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Anthony Elanga",
     "team": "Newcastle United FC",
     "goals": 2,
-    "played": 11,
+    "played": 12,
     "penalties": 0
   },
   {
     "name": "Joe Willock",
     "team": "Newcastle United FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -472,7 +479,7 @@
     "name": "Zian Flemming",
     "team": "Ipswich Town FC",
     "goals": 2,
-    "played": 14,
+    "played": 15,
     "penalties": 1
   },
   {
@@ -486,28 +493,28 @@
     "name": "Jaidon Anthony",
     "team": "Brentford FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Fabio Carvalho",
     "team": "Brentford FC",
     "goals": 2,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
     "name": "Jan Paul van Hecke",
     "team": "Tottenham Hotspur FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Antoine Semenyo",
     "team": "Manchester City FC",
     "goals": 2,
-    "played": 11,
+    "played": 12,
     "penalties": 0
   },
   {
@@ -528,14 +535,21 @@
     "name": "Kristoffer Ajer",
     "team": "Brentford FC",
     "goals": 2,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
     "name": "Dominic Solanke",
     "team": "Tottenham Hotspur FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
+    "penalties": 0
+  },
+  {
+    "name": "Jeremy Doku",
+    "team": "Manchester City FC",
+    "goals": 2,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -549,7 +563,7 @@
     "name": "Julio Enciso",
     "team": "Ipswich Town FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -570,7 +584,21 @@
     "name": "Florentino",
     "team": "Ipswich Town FC",
     "goals": 2,
-    "played": 14,
+    "played": 15,
+    "penalties": 0
+  },
+  {
+    "name": "Jacob Murphy",
+    "team": "Newcastle United FC",
+    "goals": 2,
+    "played": 17,
+    "penalties": 0
+  },
+  {
+    "name": "Alexis Mac Allister",
+    "team": "Liverpool FC",
+    "goals": 2,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -640,21 +668,14 @@
     "name": "Semi Ajayi",
     "team": "Hull City AFC",
     "goals": 1,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Nobel Mendy",
     "team": "Hull City AFC",
     "goals": 1,
-    "played": 13,
-    "penalties": 0
-  },
-  {
-    "name": "Nilson Angulo",
-    "team": "Sunderland AFC",
-    "goals": 1,
-    "played": 16,
+    "played": 14,
     "penalties": 0
   },
   {
@@ -668,35 +689,14 @@
     "name": "Michael Kayode",
     "team": "Brentford FC",
     "goals": 1,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Marc Gu\u00e9hi",
     "team": "Manchester City FC",
     "goals": 1,
-    "played": 16,
-    "penalties": 0
-  },
-  {
-    "name": "Jo\u0161ko Gvardiol",
-    "team": "Manchester City FC",
-    "goals": 1,
-    "played": 16,
-    "penalties": 0
-  },
-  {
-    "name": "Gonzalo Garc\u00eda",
-    "team": "Fulham FC",
-    "goals": 1,
-    "played": 16,
-    "penalties": 0
-  },
-  {
-    "name": "Alex Scott",
-    "team": "AFC Bournemouth",
-    "goals": 1,
-    "played": 12,
+    "played": 17,
     "penalties": 0
   }
 ]

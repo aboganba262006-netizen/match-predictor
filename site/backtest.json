@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 160,
-    "model_accuracy": 48.8,
-    "always_home_accuracy": 43.1,
-    "log_loss": 1.031,
+    "matches_evaluated": 167,
+    "model_accuracy": 48.5,
+    "always_home_accuracy": 42.5,
+    "log_loss": 1.033,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1607,6 +1607,76 @@
       "pick": "D",
       "result": "A",
       "p_actual": 0.334
+    },
+    {
+      "id": 560702,
+      "date": "2026-12-26T12:30:00Z",
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "score": "2-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.478
+    },
+    {
+      "id": 560705,
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "score": "0-2",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.29
+    },
+    {
+      "id": 560708,
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "score": "0-4",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.438
+    },
+    {
+      "id": 560709,
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "score": "1-0",
+      "pick": "A",
+      "result": "H",
+      "p_actual": 0.273
+    },
+    {
+      "id": 560711,
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "score": "0-0",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.2
+    },
+    {
+      "id": 560710,
+      "date": "2026-12-26T17:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "score": "1-1",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.295
+    },
+    {
+      "id": 560707,
+      "date": "2026-12-26T20:00:00Z",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "score": "1-2",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.507
     }
   ]
 }
