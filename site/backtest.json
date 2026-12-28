@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 167,
-    "model_accuracy": 48.5,
-    "always_home_accuracy": 42.5,
-    "log_loss": 1.033,
+    "matches_evaluated": 170,
+    "model_accuracy": 48.8,
+    "always_home_accuracy": 42.4,
+    "log_loss": 1.037,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1677,6 +1677,36 @@
       "pick": "A",
       "result": "A",
       "p_actual": 0.507
+    },
+    {
+      "id": 560706,
+      "date": "2026-12-27T14:00:00Z",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "score": "1-3",
+      "pick": "A",
+      "result": "A",
+      "p_actual": 0.382
+    },
+    {
+      "id": 560703,
+      "date": "2026-12-27T16:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "score": "2-0",
+      "pick": "H",
+      "result": "H",
+      "p_actual": 0.43
+    },
+    {
+      "id": 560704,
+      "date": "2026-12-27T19:00:00Z",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "score": "1-1",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.137
     }
   ]
 }

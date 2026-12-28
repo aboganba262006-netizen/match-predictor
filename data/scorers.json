@@ -21,6 +21,13 @@
     "penalties": 1
   },
   {
+    "name": "Jo\u00e3o Pedro",
+    "team": "Chelsea FC",
+    "goals": 8,
+    "played": 8,
+    "penalties": 0
+  },
+  {
     "name": "Harvey Barnes",
     "team": "Newcastle United FC",
     "goals": 8,
@@ -33,6 +40,13 @@
     "goals": 8,
     "played": 15,
     "penalties": 0
+  },
+  {
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "goals": 7,
+    "played": 17,
+    "penalties": 1
   },
   {
     "name": "Thierno Barry",
@@ -52,7 +66,7 @@
     "name": "Bruno Fernandes",
     "team": "Manchester United FC",
     "goals": 7,
-    "played": 16,
+    "played": 17,
     "penalties": 3
   },
   {
@@ -61,13 +75,6 @@
     "goals": 7,
     "played": 14,
     "penalties": 3
-  },
-  {
-    "name": "Kai Havertz",
-    "team": "Arsenal FC",
-    "goals": 6,
-    "played": 16,
-    "penalties": 1
   },
   {
     "name": "Marcus Tavernier",
@@ -80,7 +87,7 @@
     "name": "Morgan Rogers",
     "team": "Chelsea FC",
     "goals": 6,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -101,7 +108,7 @@
     "name": "Martin \u00d8degaard",
     "team": "Arsenal FC",
     "goals": 5,
-    "played": 16,
+    "played": 17,
     "penalties": 1
   },
   {
@@ -119,13 +126,6 @@
     "penalties": 0
   },
   {
-    "name": "Jo\u00e3o Pedro",
-    "team": "Chelsea FC",
-    "goals": 5,
-    "played": 7,
-    "penalties": 0
-  },
-  {
     "name": "Rayan Cherki",
     "team": "Manchester City FC",
     "goals": 5,
@@ -136,14 +136,14 @@
     "name": "Bryan Mbeumo",
     "team": "Manchester United FC",
     "goals": 5,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
     "name": "Liam Delap",
     "team": "Nottingham Forest FC",
     "goals": 5,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -178,14 +178,14 @@
     "name": "Cole Palmer",
     "team": "Chelsea FC",
     "goals": 4,
-    "played": 16,
+    "played": 17,
     "penalties": 1
   },
   {
     "name": "Dan Ndoye",
     "team": "Nottingham Forest FC",
     "goals": 4,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -220,7 +220,7 @@
     "name": "Jack Rudoni",
     "team": "Coventry City FC",
     "goals": 4,
-    "played": 16,
+    "played": 17,
     "penalties": 2
   },
   {
@@ -283,7 +283,7 @@
     "name": "Morgan Gibbs-White",
     "team": "Nottingham Forest FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 2
   },
   {
@@ -304,7 +304,7 @@
     "name": "Pedro Neto",
     "team": "Chelsea FC",
     "goals": 3,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -325,7 +325,7 @@
     "name": "J\u00f8rgen Strand Larsen",
     "team": "Crystal Palace FC",
     "goals": 3,
-    "played": 14,
+    "played": 15,
     "penalties": 0
   },
   {
@@ -339,7 +339,7 @@
     "name": "Bruno Guimar\u00e3es",
     "team": "Arsenal FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -381,7 +381,7 @@
     "name": "Yeremi Pino",
     "team": "Crystal Palace FC",
     "goals": 3,
-    "played": 15,
+    "played": 16,
     "penalties": 0
   },
   {
@@ -395,7 +395,7 @@
     "name": "Tatsuhiro Sakamoto",
     "team": "Coventry City FC",
     "goals": 3,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -472,7 +472,7 @@
     "name": "Tyrick Mitchell",
     "team": "Crystal Palace FC",
     "goals": 2,
-    "played": 13,
+    "played": 14,
     "penalties": 0
   },
   {
@@ -486,7 +486,7 @@
     "name": "Igor Jesus",
     "team": "Nottingham Forest FC",
     "goals": 2,
-    "played": 11,
+    "played": 12,
     "penalties": 0
   },
   {
@@ -521,7 +521,7 @@
     "name": "Jordan Henderson",
     "team": "Chelsea FC",
     "goals": 2,
-    "played": 11,
+    "played": 12,
     "penalties": 0
   },
   {
@@ -556,7 +556,7 @@
     "name": "Noni Madueke",
     "team": "Arsenal FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -570,7 +570,7 @@
     "name": "Gabriel Magalh\u00e3es",
     "team": "Arsenal FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -602,10 +602,17 @@
     "penalties": 0
   },
   {
+    "name": "Youri Tielemans",
+    "team": "Manchester United FC",
+    "goals": 2,
+    "played": 17,
+    "penalties": 0
+  },
+  {
     "name": "Eberechi Eze",
     "team": "Arsenal FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -633,7 +640,7 @@
     "name": "Brandon Thomas-Asante",
     "team": "Coventry City FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -647,7 +654,7 @@
     "name": "Estevao",
     "team": "Chelsea FC",
     "goals": 2,
-    "played": 16,
+    "played": 17,
     "penalties": 0
   },
   {
@@ -661,7 +668,7 @@
     "name": "Dar\u00edo Osorio",
     "team": "Crystal Palace FC",
     "goals": 2,
-    "played": 12,
+    "played": 13,
     "penalties": 0
   },
   {
@@ -688,13 +695,6 @@
   {
     "name": "Michael Kayode",
     "team": "Brentford FC",
-    "goals": 1,
-    "played": 17,
-    "penalties": 0
-  },
-  {
-    "name": "Marc Gu\u00e9hi",
-    "team": "Manchester City FC",
     "goals": 1,
     "played": 17,
     "penalties": 0
