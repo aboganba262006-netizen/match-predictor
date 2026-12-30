@@ -1,98 +1,5 @@
 [
   {
-    "id": 560716,
-    "date": "2026-12-29T19:30:00Z",
-    "home": "Hull City AFC",
-    "away": "Leeds United FC",
-    "home_win": 37,
-    "draw": 32,
-    "away_win": 31,
-    "pick": "H",
-    "result": null,
-    "score": null,
-    "xg_home": 1.0,
-    "xg_away": 0.91,
-    "top_scorers": [
-      {
-        "name": "Oliver McBurnie",
-        "team": "Hull City AFC",
-        "prob": 31
-      },
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United FC",
-        "prob": 31
-      },
-      {
-        "name": "Noah Okafor",
-        "team": "Leeds United FC",
-        "prob": 18
-      }
-    ]
-  },
-  {
-    "id": 560719,
-    "date": "2026-12-29T19:30:00Z",
-    "home": "Tottenham Hotspur FC",
-    "away": "Brighton & Hove Albion FC",
-    "home_win": 27,
-    "draw": 28,
-    "away_win": 46,
-    "pick": "A",
-    "result": null,
-    "score": null,
-    "xg_home": 0.7,
-    "xg_away": 1.37,
-    "top_scorers": [
-      {
-        "name": "Jack Hinshelwood",
-        "team": "Brighton & Hove Albion FC",
-        "prob": 24
-      },
-      {
-        "name": "James Maddison",
-        "team": "Tottenham Hotspur FC",
-        "prob": 21
-      },
-      {
-        "name": "Pascal Gro\u00df",
-        "team": "Brighton & Hove Albion FC",
-        "prob": 20
-      }
-    ]
-  },
-  {
-    "id": 560720,
-    "date": "2026-12-29T20:15:00Z",
-    "home": "Everton FC",
-    "away": "Manchester City FC",
-    "home_win": 19,
-    "draw": 19,
-    "away_win": 62,
-    "pick": "A",
-    "result": null,
-    "score": null,
-    "xg_home": 1.17,
-    "xg_away": 1.76,
-    "top_scorers": [
-      {
-        "name": "Erling Haaland",
-        "team": "Manchester City FC",
-        "prob": 56
-      },
-      {
-        "name": "Thierno Barry",
-        "team": "Everton FC",
-        "prob": 36
-      },
-      {
-        "name": "Rayan Cherki",
-        "team": "Manchester City FC",
-        "prob": 24
-      }
-    ]
-  },
-  {
     "id": 560712,
     "date": "2026-12-30T19:30:00Z",
     "home": "Fulham FC",
@@ -103,8 +10,8 @@
     "pick": "A",
     "result": null,
     "score": null,
-    "xg_home": 0.76,
-    "xg_away": 1.64,
+    "xg_home": 0.75,
+    "xg_away": 1.67,
     "top_scorers": [
       {
         "name": "Bukayo Saka",
@@ -135,7 +42,7 @@
     "result": null,
     "score": null,
     "xg_home": 0.95,
-    "xg_away": 2.14,
+    "xg_away": 2.18,
     "top_scorers": [
       {
         "name": "Keane Lewis-Potter",
@@ -165,8 +72,8 @@
     "pick": "H",
     "result": null,
     "score": null,
-    "xg_home": 1.62,
-    "xg_away": 0.94,
+    "xg_home": 1.6,
+    "xg_away": 0.95,
     "top_scorers": [
       {
         "name": "Harvey Barnes",
@@ -196,8 +103,8 @@
     "pick": "H",
     "result": null,
     "score": null,
-    "xg_home": 1.57,
-    "xg_away": 1.28,
+    "xg_home": 1.55,
+    "xg_away": 1.29,
     "top_scorers": [
       {
         "name": "Bruno Fernandes",
@@ -207,7 +114,7 @@
       {
         "name": "Brian Brobbey",
         "team": "Sunderland AFC",
-        "prob": 36
+        "prob": 37
       },
       {
         "name": "Bryan Mbeumo",
@@ -227,8 +134,8 @@
     "pick": "A",
     "result": null,
     "score": null,
-    "xg_home": 1.46,
-    "xg_away": 1.79,
+    "xg_home": 1.45,
+    "xg_away": 1.82,
     "top_scorers": [
       {
         "name": "Jean-Philippe Mateta",
@@ -258,8 +165,8 @@
     "pick": "H",
     "result": null,
     "score": null,
-    "xg_home": 1.48,
-    "xg_away": 1.23,
+    "xg_home": 1.47,
+    "xg_away": 1.25,
     "top_scorers": [
       {
         "name": "Nicolas Jackson",
@@ -289,13 +196,13 @@
     "pick": "A",
     "result": null,
     "score": null,
-    "xg_home": 1.5,
-    "xg_away": 2.28,
+    "xg_home": 1.49,
+    "xg_away": 2.31,
     "top_scorers": [
       {
         "name": "Jo\u00e3o Pedro",
         "team": "Chelsea FC",
-        "prob": 69
+        "prob": 70
       },
       {
         "name": "Emanuel Emegha",
@@ -306,6 +213,99 @@
         "name": "Morgan Rogers",
         "team": "Chelsea FC",
         "prob": 34
+      }
+    ]
+  },
+  {
+    "id": 560724,
+    "date": "2027-01-01T20:00:00Z",
+    "home": "Leeds United FC",
+    "away": "Everton FC",
+    "home_win": 54,
+    "draw": 23,
+    "away_win": 23,
+    "pick": "H",
+    "result": null,
+    "score": null,
+    "xg_home": 1.61,
+    "xg_away": 0.62,
+    "top_scorers": [
+      {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United FC",
+        "prob": 45
+      },
+      {
+        "name": "Noah Okafor",
+        "team": "Leeds United FC",
+        "prob": 25
+      },
+      {
+        "name": "Thierno Barry",
+        "team": "Everton FC",
+        "prob": 21
+      }
+    ]
+  },
+  {
+    "id": 560730,
+    "date": "2027-01-02T12:30:00Z",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Manchester United FC",
+    "home_win": 51,
+    "draw": 25,
+    "away_win": 24,
+    "pick": "H",
+    "result": null,
+    "score": null,
+    "xg_home": 2.93,
+    "xg_away": 0.71,
+    "top_scorers": [
+      {
+        "name": "Jack Hinshelwood",
+        "team": "Brighton & Hove Albion FC",
+        "prob": 42
+      },
+      {
+        "name": "Pascal Gro\u00df",
+        "team": "Brighton & Hove Albion FC",
+        "prob": 38
+      },
+      {
+        "name": "Charalampos Kostoulas",
+        "team": "Brighton & Hove Albion FC",
+        "prob": 38
+      }
+    ]
+  },
+  {
+    "id": 560723,
+    "date": "2027-01-02T15:00:00Z",
+    "home": "Brentford FC",
+    "away": "Crystal Palace FC",
+    "home_win": 58,
+    "draw": 21,
+    "away_win": 21,
+    "pick": "H",
+    "result": null,
+    "score": null,
+    "xg_home": 2.74,
+    "xg_away": 0.95,
+    "top_scorers": [
+      {
+        "name": "Keane Lewis-Potter",
+        "team": "Brentford FC",
+        "prob": 38
+      },
+      {
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace FC",
+        "prob": 36
+      },
+      {
+        "name": "Kevin Schade",
+        "team": "Brentford FC",
+        "prob": 31
       }
     ]
   }

@@ -1,10 +1,10 @@
 {
   "summary": {
     "warmup_matches": 1140,
-    "matches_evaluated": 170,
-    "model_accuracy": 48.8,
-    "always_home_accuracy": 42.4,
-    "log_loss": 1.037,
+    "matches_evaluated": 173,
+    "model_accuracy": 48.0,
+    "always_home_accuracy": 41.6,
+    "log_loss": 1.043,
     "uniform_log_loss": 1.099
   },
   "matches": [
@@ -1707,6 +1707,36 @@
       "pick": "A",
       "result": "D",
       "p_actual": 0.137
+    },
+    {
+      "id": 560716,
+      "date": "2026-12-29T19:30:00Z",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "score": "0-5",
+      "pick": "H",
+      "result": "A",
+      "p_actual": 0.312
+    },
+    {
+      "id": 560719,
+      "date": "2026-12-29T19:30:00Z",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "score": "1-1",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.276
+    },
+    {
+      "id": 560720,
+      "date": "2026-12-29T20:15:00Z",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "score": "0-0",
+      "pick": "A",
+      "result": "D",
+      "p_actual": 0.193
     }
   ]
 }
